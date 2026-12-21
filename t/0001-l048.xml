@@ -3,6 +3,38 @@
 <diff>
   <add sel="/language">
     <page id="1972092456" title="Full Slot Groups" descr="" voice="no">
+      <!-- mod identity -->
+      <t id="1">Pełne grupy miejsc</t>
+      <t id="2">Kliknij prawym przyciskiem myszy wieżyczkę lub osłonę w menu konfiguracji, aby wypełnić całą jej grupę albo skopiować ją do każdej pasującej grupy lub miejsca.</t>
+
+      <!-- Section: right-click actions (100) -->
+      <t id="100">Wypełnij tę grupę</t>
+      <t id="101">Wypełnij pasujące grupy</t>
+      <t id="102">Wypełnij pasujące grupy, z zastąpieniem</t>
+      <t id="103">Kopiuj do pasujących grup</t>
+      <t id="104">Kopiuj do pasujących grup, z zastąpieniem</t>
+      <t id="105">Wypełnij pasujące grupy globalnie</t>
+      <t id="106">Wypełnij pasujące grupy globalnie, z zastąpieniem</t>
+      <t id="107">Kopiuj do pasujących grup globalnie</t>
+      <t id="108">Kopiuj do pasujących grup globalnie, z zastąpieniem</t>
+      <t id="110">Ten przedmiot w każdym miejscu tej grupy.</t>
+      <t id="111">Ten przedmiot w każdym miejscu tej grupy i każdej innej grupy w tej zakładce, do której pasuje. Grupa z innym przedmiotem zachowuje swój przedmiot.</t>
+      <t id="112">Ten przedmiot w każdym miejscu tej grupy i każdej innej grupy w tej zakładce, do której pasuje, zastępując ich zawartość.</t>
+      <t id="113">Przedmiot tej grupy wraz z liczbą sztuk trafia do każdej innej grupy w tej zakładce, do której pasuje. Grupa z innym przedmiotem zachowuje swój przedmiot, a grupa z tym przedmiotem nigdy nie otrzyma mniej sztuk.</t>
+      <t id="114">Przedmiot tej grupy wraz z liczbą sztuk trafia do każdej innej grupy w tej zakładce, do której pasuje, zastępując ich zawartość.</t>
+      <t id="115">Ten przedmiot w tym miejscu i w każdym innym pustym miejscu, do którego pasuje.</t>
+      <t id="116">Ten przedmiot w tym miejscu i w każdym innym miejscu, do którego pasuje, zastępując ich zawartość.</t>
+      <t id="117">Ten przedmiot w każdym innym pustym miejscu, do którego pasuje.</t>
+      <t id="118">Ten przedmiot w każdym innym miejscu, do którego pasuje, zastępując ich zawartość.</t>
+      <t id="120">Wypełnij pasujące miejsca</t>
+      <t id="121">Wypełnij pasujące miejsca, z zastąpieniem</t>
+      <t id="122">Kopiuj do pasujących miejsc</t>
+      <t id="123">Kopiuj do pasujących miejsc, z zastąpieniem</t>
+      <t id="130">Ten przedmiot w każdym miejscu tej grupy i każdej innej grupy, do której pasuje, w zakładkach Grupy wieżyczek i Grupy silnika. Grupa z innym przedmiotem zachowuje swój przedmiot.</t>
+      <t id="131">Ten przedmiot w każdym miejscu tej grupy i każdej innej grupy, do której pasuje, w zakładkach Grupy wieżyczek i Grupy silnika, zastępując ich zawartość.</t>
+      <t id="132">Przedmiot tej grupy wraz z liczbą sztuk trafia do każdej innej grupy, do której pasuje, w zakładkach Grupy wieżyczek i Grupy silnika. Grupa z innym przedmiotem zachowuje swój przedmiot, a grupa z tym przedmiotem nigdy nie otrzyma mniej sztuk.</t>
+      <t id="133">Przedmiot tej grupy wraz z liczbą sztuk trafia do każdej innej grupy, do której pasuje, w zakładkach Grupy wieżyczek i Grupy silnika, zastępując ich zawartość.</t>
+
       <!-- Section: Debug (90900) -->
       <t id="90900">Debugowanie</t>
       <t id="90910">Poziom debugowania</t>

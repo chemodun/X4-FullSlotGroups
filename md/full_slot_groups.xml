@@ -23,7 +23,6 @@
       <actions>
         <set_value name="$cfg" exact="table[
           $debugLevel = 'none',
-          $groupMode = 'off',
         ]" />
         <do_if value="@player.entity.$FullSlotGroupsConfig == null">
           <set_value name="player.entity.$FullSlotGroupsConfig" exact="$cfg" />
@@ -68,31 +67,6 @@
             <set_value name="$cfg" exact="player.entity.$FullSlotGroupsConfig" />
 
             <run_actions ref="md.Options_Helper.Add_Title_Row">
-              <param name="title" value="{1972092456, 90000}" />
-            </run_actions>
-            <set_value name="$groupModeOptions" exact="[
-              table[$text = {1972092456, 90003}, $value = 'off'],
-              table[$text = {1972092456, 90004}, $value = 'empty'],
-              table[$text = {1972092456, 90005}, $value = 'always']
-            ]" />
-            <set_value name="$groupModeIndexes" exact="['off', 'empty', 'always']" />
-            <set_value name="$groupModeCurrentIndex" exact="$groupModeIndexes.indexof.{@$cfg.$groupMode}" />
-            <do_if value="$groupModeCurrentIndex == 0">
-              <set_value name="$groupModeCurrentIndex" exact="1" />
-            </do_if>
-            <run_actions ref="md.Options_Helper.Add_Dropdown">
-              <param name="id" value="'groupMode'" />
-              <param name="options" value="$groupModeOptions" />
-              <param name="currentIndex" value="$groupModeCurrentIndex" />
-              <param name="col" value="1" />
-              <param name="textColSpan" value="6" />
-              <param name="text" value="{1972092456, 90001}" />
-              <param name="dropdownColSpan" value="6" />
-              <param name="handle" value="Handle_Dropdown_Changed" />
-              <param name="mouseOverText" value="{1972092456, 90002}" />
-            </run_actions>
-
-            <run_actions ref="md.Options_Helper.Add_Title_Row">
               <param name="title" value="{1972092456, 90900}" />
             </run_actions>
             <set_value name="$debugLevelOptions" exact="[
@@ -116,9 +90,6 @@
               <param name="handle" value="Handle_Dropdown_Changed" />
             </run_actions>
 
-            <remove_value name="$groupModeOptions" />
-            <remove_value name="$groupModeIndexes" />
-            <remove_value name="$groupModeCurrentIndex" />
             <remove_value name="$debugLevelOptions" />
             <remove_value name="$debugLevelIndexes" />
             <remove_value name="$debugLevelCurrentIndex" />

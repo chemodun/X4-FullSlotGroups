@@ -11,8 +11,7 @@ Right-click a turret or shield in the loadout screen to fill its whole group, or
 - **Single slots**: for the guns, turrets and shields outside groups, right-click the item a slot holds and pick **Copy to matching slots** to put it into every other empty slot it fits, or **with replace** for every slot it fits. On an empty slot any item offers **Fill matching slots**: this slot and the other slots in one step.
 - **Only what applies**: the matching entries appear only when another group or slot takes the item.
 - **Station modules too**: the group actions work in the loadout of a station module in the build menu.
-- **Automatic fill, if wanted**: an option makes a left click on a group's item fill the whole group, off by default.
-- **One step back**: the build menu's **Undo** takes a whole action back in one press.
+- **One step back**: in the ship loadout screen, **Undo** takes a whole action back in one press.
 - Works wherever the game's loadout screen is used: buying a ship at a shipyard, upgrading at a wharf or equipment dock, and the station build menu.
 - **Works with SW Interworlds**: tested in the [X4 Star Wars Interworlds (SWI)](https://www.nexusmods.com/x4foundations/mods/349) total conversion, version 0.91.
 
@@ -87,10 +86,7 @@ The group actions work the same way in the loadout of a station module. A statio
 
 ## Options
 
-The **Full Slot Groups** page in **Extension Options** holds:
-
-- **Automatic group fill**, for a left click on a group's item: **Off** (default) leaves the count of one, as without this extension; **Fill empty groups** fills an empty group to all its slots; **Always fill** also fills a group that changes to another item.
-- The debug level for the game log: **None**, **Debug** (one line per action) or **Trace** (one line per changed group or slot).
+The **Full Slot Groups** page in **Extension Options** holds the debug level for the game log: **None**, **Debug** (one line per action) or **Trace** (one line per changed group or slot).
 
 ![The Full Slot Groups page in Extension Options](docs/images/options_page.png)
 
@@ -107,7 +103,7 @@ The **Full Slot Groups** page in **Extension Options** holds:
 
 ## Changelog
 
-### [1.00] - 2026-12-??
+### [1.00] - 2026-12-21
 
 - **Added**
   - Initial public version

@@ -3,6 +3,38 @@
 <diff>
   <add sel="/language">
     <page id="1972092456" title="Full Slot Groups" descr="" voice="no">
+      <!-- mod identity -->
+      <t id="1">Volle Slotgruppen</t>
+      <t id="2">Rechtsklicke beim Bearbeiten der Ausrüstung auf einen Geschützturm oder Schild, um seine ganze Gruppe zu füllen oder ihn in jede passende Gruppe oder jeden passenden Slot zu kopieren.</t>
+
+      <!-- Section: right-click actions (100) -->
+      <t id="100">Diese Gruppe füllen</t>
+      <t id="101">Passende Gruppen füllen</t>
+      <t id="102">Passende Gruppen füllen, mit Ersetzen</t>
+      <t id="103">In passende Gruppen kopieren</t>
+      <t id="104">In passende Gruppen kopieren, mit Ersetzen</t>
+      <t id="105">Passende Gruppen global füllen</t>
+      <t id="106">Passende Gruppen global füllen, mit Ersetzen</t>
+      <t id="107">Global in passende Gruppen kopieren</t>
+      <t id="108">Global in passende Gruppen kopieren, mit Ersetzen</t>
+      <t id="110">Dieser Gegenstand kommt in jeden Slot dieser Gruppe.</t>
+      <t id="111">Dieser Gegenstand kommt in jeden Slot dieser Gruppe und jeder anderen Gruppe dieses Reiters, in die er passt. Eine Gruppe mit einem anderen Gegenstand behält ihn.</t>
+      <t id="112">Dieser Gegenstand kommt in jeden Slot dieser Gruppe und jeder anderen Gruppe dieses Reiters, in die er passt, und ersetzt, was dort verbaut ist.</t>
+      <t id="113">Gegenstand und Anzahl dieser Gruppe werden in jede andere Gruppe dieses Reiters übernommen, in die der Gegenstand passt. Eine Gruppe mit einem anderen Gegenstand behält ihn, eine mit diesem Gegenstand bekommt nie weniger.</t>
+      <t id="114">Gegenstand und Anzahl dieser Gruppe werden in jede andere Gruppe dieses Reiters übernommen, in die der Gegenstand passt, und ersetzen, was dort verbaut ist.</t>
+      <t id="115">Dieser Gegenstand kommt in diesen Slot und in jeden anderen leeren Slot, in den er passt.</t>
+      <t id="116">Dieser Gegenstand kommt in diesen Slot und in jeden anderen Slot, in den er passt, und ersetzt, was dort verbaut ist.</t>
+      <t id="117">Dieser Gegenstand kommt in jeden anderen leeren Slot, in den er passt.</t>
+      <t id="118">Dieser Gegenstand kommt in jeden anderen Slot, in den er passt, und ersetzt, was dort verbaut ist.</t>
+      <t id="120">Passende Slots füllen</t>
+      <t id="121">Passende Slots füllen, mit Ersetzen</t>
+      <t id="122">In passende Slots kopieren</t>
+      <t id="123">In passende Slots kopieren, mit Ersetzen</t>
+      <t id="130">Dieser Gegenstand kommt in jeden Slot dieser Gruppe und jeder anderen Gruppe, in die er passt, in Geschützturmgruppen und Antriebsgruppen gleichermaßen. Eine Gruppe mit einem anderen Gegenstand behält ihn.</t>
+      <t id="131">Dieser Gegenstand kommt in jeden Slot dieser Gruppe und jeder anderen Gruppe, in die er passt, in Geschützturmgruppen und Antriebsgruppen gleichermaßen, und ersetzt, was dort verbaut ist.</t>
+      <t id="132">Gegenstand und Anzahl dieser Gruppe werden in jede andere Gruppe übernommen, in die der Gegenstand passt, in Geschützturmgruppen und Antriebsgruppen gleichermaßen. Eine Gruppe mit einem anderen Gegenstand behält ihn, eine mit diesem Gegenstand bekommt nie weniger.</t>
+      <t id="133">Gegenstand und Anzahl dieser Gruppe werden in jede andere Gruppe übernommen, in die der Gegenstand passt, in Geschützturmgruppen und Antriebsgruppen gleichermaßen, und ersetzen, was dort verbaut ist.</t>
+
       <!-- Section: Debug (90900) -->
       <t id="90900">Debug</t>
       <t id="90910">Debug-Stufe</t>

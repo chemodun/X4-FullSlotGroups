@@ -3,6 +3,38 @@
 <diff>
   <add sel="/language">
     <page id="1972092456" title="Full Slot Groups" descr="" voice="no">
+      <!-- mod identity -->
+      <t id="1">Groupes d'emplacements complets</t>
+      <t id="2">Faites un clic droit sur une tourelle ou un bouclier en éditant le chargement pour remplir tout son groupe, ou pour copier l'objet vers chaque groupe ou emplacement compatible.</t>
+
+      <!-- Section: right-click actions (100) -->
+      <t id="100">Remplir ce groupe</t>
+      <t id="101">Remplir les groupes compatibles</t>
+      <t id="102">Remplir les groupes compatibles, avec remplacement</t>
+      <t id="103">Copier vers les groupes compatibles</t>
+      <t id="104">Copier vers les groupes compatibles, avec remplacement</t>
+      <t id="105">Remplir globalement les groupes compatibles</t>
+      <t id="106">Remplir globalement les groupes compatibles, avec remplacement</t>
+      <t id="107">Copier globalement vers les groupes compatibles</t>
+      <t id="108">Copier globalement vers les groupes compatibles, avec remplacement</t>
+      <t id="110">Cet objet va dans chaque emplacement de ce groupe.</t>
+      <t id="111">Cet objet va dans chaque emplacement de ce groupe et de chaque autre groupe compatible de cet onglet. Un groupe équipé d'un autre objet le conserve.</t>
+      <t id="112">Cet objet va dans chaque emplacement de ce groupe et de chaque autre groupe compatible de cet onglet, en remplaçant ce qui y est installé.</t>
+      <t id="113">L'objet et la quantité de ce groupe sont copiés vers chaque autre groupe compatible de cet onglet. Un groupe équipé d'un autre objet le conserve, un groupe équipé de cet objet n'en reçoit jamais moins.</t>
+      <t id="114">L'objet et la quantité de ce groupe sont copiés vers chaque autre groupe compatible de cet onglet, en remplaçant ce qui y est installé.</t>
+      <t id="115">Cet objet va dans cet emplacement et dans chaque autre emplacement vide compatible.</t>
+      <t id="116">Cet objet va dans cet emplacement et dans chaque autre emplacement compatible, en remplaçant ce qui y est installé.</t>
+      <t id="117">Cet objet va dans chaque autre emplacement vide compatible.</t>
+      <t id="118">Cet objet va dans chaque autre emplacement compatible, en remplaçant ce qui y est installé.</t>
+      <t id="120">Remplir les emplacements compatibles</t>
+      <t id="121">Remplir les emplacements compatibles, avec remplacement</t>
+      <t id="122">Copier vers les emplacements compatibles</t>
+      <t id="123">Copier vers les emplacements compatibles, avec remplacement</t>
+      <t id="130">Cet objet va dans chaque emplacement de ce groupe et de chaque autre groupe compatible, dans les Groupes de tourelles comme dans les Groupes de moteurs. Un groupe équipé d'un autre objet le conserve.</t>
+      <t id="131">Cet objet va dans chaque emplacement de ce groupe et de chaque autre groupe compatible, dans les Groupes de tourelles comme dans les Groupes de moteurs, en remplaçant ce qui y est installé.</t>
+      <t id="132">L'objet et la quantité de ce groupe sont copiés vers chaque autre groupe compatible, dans les Groupes de tourelles comme dans les Groupes de moteurs. Un groupe équipé d'un autre objet le conserve, un groupe équipé de cet objet n'en reçoit jamais moins.</t>
+      <t id="133">L'objet et la quantité de ce groupe sont copiés vers chaque autre groupe compatible, dans les Groupes de tourelles comme dans les Groupes de moteurs, en remplaçant ce qui y est installé.</t>
+
       <!-- Section: Debug (90900) -->
       <t id="90900">Débogage</t>
       <t id="90910">Niveau de débogage</t>

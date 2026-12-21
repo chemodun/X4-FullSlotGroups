@@ -3,6 +3,38 @@
 <diff>
   <add sel="/language">
     <page id="1972092456" title="Full Slot Groups" descr="" voice="no">
+      <!-- mod identity -->
+      <t id="1">Grupos de ranuras completos</t>
+      <t id="2">Haz clic derecho en una torreta o un escudo en la pantalla de distribución para llenar todo su grupo, o para copiarlo a cada grupo o ranura compatible.</t>
+
+      <!-- Section: right-click actions (100) -->
+      <t id="100">Llenar este grupo</t>
+      <t id="101">Llenar grupos compatibles</t>
+      <t id="102">Llenar grupos compatibles, con reemplazo</t>
+      <t id="103">Copiar a grupos compatibles</t>
+      <t id="104">Copiar a grupos compatibles, con reemplazo</t>
+      <t id="105">Llenar grupos compatibles globalmente</t>
+      <t id="106">Llenar grupos compatibles globalmente, con reemplazo</t>
+      <t id="107">Copiar a grupos compatibles globalmente</t>
+      <t id="108">Copiar a grupos compatibles globalmente, con reemplazo</t>
+      <t id="110">Este artículo en cada ranura de este grupo.</t>
+      <t id="111">Este artículo en cada ranura de este grupo y de todos los demás grupos de esta pestaña en los que encaje. Un grupo con otro artículo lo conserva.</t>
+      <t id="112">Este artículo en cada ranura de este grupo y de todos los demás grupos de esta pestaña en los que encaje, reemplazando lo que tengan.</t>
+      <t id="113">El artículo y la cantidad de este grupo pasan a todos los demás grupos de esta pestaña en los que encaje. Un grupo con otro artículo lo conserva, y uno con este artículo nunca recibe menos.</t>
+      <t id="114">El artículo y la cantidad de este grupo pasan a todos los demás grupos de esta pestaña en los que encaje, reemplazando lo que tengan.</t>
+      <t id="115">Este artículo en esta ranura y en todas las demás ranuras vacías en las que encaje.</t>
+      <t id="116">Este artículo en esta ranura y en todas las demás ranuras en las que encaje, reemplazando lo que tengan.</t>
+      <t id="117">Este artículo en todas las demás ranuras vacías en las que encaje.</t>
+      <t id="118">Este artículo en todas las demás ranuras en las que encaje, reemplazando lo que tengan.</t>
+      <t id="120">Llenar ranuras compatibles</t>
+      <t id="121">Llenar ranuras compatibles, con reemplazo</t>
+      <t id="122">Copiar a ranuras compatibles</t>
+      <t id="123">Copiar a ranuras compatibles, con reemplazo</t>
+      <t id="130">Este artículo en cada ranura de este grupo y de todos los demás grupos en los que encaje, tanto en Grupos de Torreta como en Grupos de Motores. Un grupo con otro artículo lo conserva.</t>
+      <t id="131">Este artículo en cada ranura de este grupo y de todos los demás grupos en los que encaje, tanto en Grupos de Torreta como en Grupos de Motores, reemplazando lo que tengan.</t>
+      <t id="132">El artículo y la cantidad de este grupo pasan a todos los demás grupos en los que encaje, tanto en Grupos de Torreta como en Grupos de Motores. Un grupo con otro artículo lo conserva, y uno con este artículo nunca recibe menos.</t>
+      <t id="133">El artículo y la cantidad de este grupo pasan a todos los demás grupos en los que encaje, tanto en Grupos de Torreta como en Grupos de Motores, reemplazando lo que tengan.</t>
+
       <!-- Section: Debug (90900) -->
       <t id="90900">Depuración</t>
       <t id="90910">Nivel de depuración</t>

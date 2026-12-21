@@ -1,5 +1,5 @@
 -- Full Slot Groups - right-click actions in the ship and station-module loadout screens that fill a turret or shield
--- group, or copy an item to every matching group or slot; optionally a group pick fills the whole group.
+-- group, or copy an item to every matching group or slot.
 -- Design notes: claude/mod-full_slot_groups.md.
 
 ---@diagnostic disable-next-line: unresolved-require
@@ -18,10 +18,6 @@ local PAGE = 1972092456
 
 -- single slot types with actions; vanilla already sets engines and thrusters as one
 local SLOT_TYPES = { weapon = true, turret = true, shield = true }
-
-local GROUP_MODES = { off = true, empty = true, always = true }
-
-local UIX_CARD_CALLBACK = "displaySlots_on_create_upgrade_button"
 
 -- current: only on the card of the item the group or slot holds; other: only on any other card;
 -- empty: only when the slot holds nothing; matching: other groups or slots of this tab; global: both group tabs
@@ -48,10 +44,6 @@ local SLOT_ENTRIES = {
 local fsg = {
   configBlackboard = "$FullSlotGroupsConfig",
   debugLevel = "none",
-  -- off: vanilla's count of one; empty: an empty group gets all its slots; always: also a group that changes item
-  groupMode = "off",
-  -- per menu name: true when group card clicks go through the UIX callback
-  uixCards = {},
   -- per menu name: { row, col } of the card last right-clicked
   cardCells = {},
 }
@@ -75,8 +67,6 @@ function fsg.ReadConfig()
   local cfg = GetNPCBlackboard(playerId, fsg.configBlackboard)
   if type(cfg) ~= "table" then cfg = {} end
   fsg.debugLevel = cfg.debugLevel and tostring(cfg.debugLevel) or "none"
-  local mode = cfg.groupMode and tostring(cfg.groupMode)
-  fsg.groupMode = GROUP_MODES[mode] and mode or "off"
 end
 
 -- *** helpers ***
@@ -104,79 +94,6 @@ local function isVolatile(menu, utype, macro)
   if macro == "" then return false end
   local upgradeware = findWare(menu, utype, macro)
   return (upgradeware and upgradeware.ware and GetWareData(upgradeware.ware, "volatile")) and true or false
-end
-
--- *** automatic group fill (left click) ***
-
--- Runs before vanilla, which keeps a count other than 0 and still caps it for an installed item it does not sell.
-function fsg.AutoFillGroup(menu, utype, group, macro)
-  local upgradetype = Helper.findUpgradeType(utype)
-  if not upgradetype or upgradetype.supertype ~= "group" then return end
-  local entry = planOf(menu)[utype] and planOf(menu)[utype][group]
-  if not entry or entry.macro == macro then return end
-  if fsg.groupMode == "empty" and entry.count ~= 0 then return end
-  local slots = menu.groups[group] and menu.groups[group][upgradetype.grouptype]
-  local total = slots and slots.total or 0
-  if entry.count >= total then return end
-  fsg.Debug("%s %s: %s, count %s -> %s", utype, group, macro, entry.count, total)
-  entry.count = total
-end
-
-local function runAutoFill(menu, utype, group, macro)
-  fsg.ReadConfig()
-  if fsg.groupMode ~= "off" and macro ~= "" then
-    local ok, err = pcall(fsg.AutoFillGroup, menu, utype, group, macro)
-    if not ok then fsg.Error("group fill failed: %s", tostring(err)) end
-  end
-end
-
--- Covers every group pick; returns vanilla's function for the UIX card path.
-local function hookAutoFill(menu)
-  local selectGroup = menu.buttonSelectGroupUpgrade
-  if type(selectGroup) ~= "function" then
-    fsg.Error("%s: buttonSelectGroupUpgrade not found, no automatic group fill", menu.name)
-    return
-  end
-  menu.buttonSelectGroupUpgrade = function(utype, group, macro, ...)
-    runAutoFill(menu, utype, group, macro)
-    return selectGroup(utype, group, macro, ...)
-  end
-  return selectGroup
-end
-
--- the row and column of a clicked button, found as vanilla's buttonOver does
-local function buttonCell(menu, button)
-  for _, entry in ipairs(menu.buttonScriptMap or {}) do
-    if entry.button == button then return entry.row, entry.col end
-  end
-end
-
--- UIX: a group card's click fills, then picks as vanilla's own click; nil keeps vanilla's click.
-function fsg.OnCreateUpgradeButton(menu, selectGroup, data)
-  if not (data.grouped and data.active and data.useable) or (data.macro or "") == "" then return nil end
-  fsg.ReadConfig()
-  if fsg.groupMode == "off" then return nil end
-  local utype, group, macro = data.upgradetype, data.slot, data.macro
-  return {
-    onclick = function(button)
-      runAutoFill(menu, utype, group, macro)
-      local row, col = buttonCell(menu, button)
-      return selectGroup(utype, group, macro, row, col)
-    end,
-  }
-end
-
--- Card clicks go through the UIX callback where UIX lists it; the wrap still covers the 3D-model slot list.
-local function hookCardCallback(menu, selectGroup)
-  local supported = menu.uix_isCallbackSupported
-  if not selectGroup or type(supported) ~= "function" or type(menu.registerCallback) ~= "function" then return false end
-  if not supported(UIX_CARD_CALLBACK) then return false end
-  menu.registerCallback(UIX_CARD_CALLBACK, function(data)
-    local ok, result = pcall(fsg.OnCreateUpgradeButton, menu, selectGroup, data)
-    if ok then return result end
-    fsg.Error("%s failed: %s", UIX_CARD_CALLBACK, tostring(result))
-  end, "full_slot_groups")
-  return true
 end
 
 -- *** what an action changes ***
@@ -533,12 +450,7 @@ local function init()
   fsg.ReadConfig()
   for _, name in ipairs({ SHIP_MENU, STATION_MENU }) do
     local menu = findMenu(name)
-    if menu then
-      local selectGroup = hookAutoFill(menu)
-      fsg.uixCards[name] = hookCardCallback(menu, selectGroup)
-      fsg.Debug("%s: group card clicks %s", name, fsg.uixCards[name] and ("through UIX " .. UIX_CARD_CALLBACK) or "through the wrap")
-      hookContext(menu)
-    end
+    if menu then hookContext(menu) end
   end
 end
 

@@ -5,7 +5,7 @@
     <page id="1972092456" title="Full Slot Groups" descr="" voice="no">
       <!-- mod identity -->
       <t id="1">Full Slot Groups</t>
-      <t id="2">Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot. A picked item can also fill its group on its own.</t>
+      <t id="2">Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot.</t>
 
       <!-- Section: right-click actions (100) -->
       <t id="100">Fill this group</t>
@@ -34,14 +34,6 @@
       <t id="131">This item in every slot of this group and of every other group it fits, in Turret Groups and Engine Groups alike, replacing what they hold.</t>
       <t id="132">This group's item and count go to every other group it fits, in Turret Groups and Engine Groups alike. A group with another item keeps it, one with this item never gets fewer.</t>
       <t id="133">This group's item and count go to every other group it fits, in Turret Groups and Engine Groups alike, replacing what they hold.</t>
-
-      <!-- Section: Loadout (90000) -->
-      <t id="90000">Loadout</t>
-      <t id="90001">Automatic group fill</t>
-      <t id="90002">What a turret or shield group of a ship or a station module gets when an item is picked for it with a left click. "{1972092456,90003}": one slot, as without this extension. "{1972092456,90004}": an empty group gets the item in all its slots. "{1972092456,90005}": also a group that changes to another item. The right-click actions work in every mode.</t>
-      <t id="90003">Off</t>
-      <t id="90004">Fill empty groups</t>
-      <t id="90005">Always fill</t>
 
       <!-- Section: Debug (90900) -->
       <t id="90900">Debug</t>

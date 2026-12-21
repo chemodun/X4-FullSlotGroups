@@ -9,59 +9,57 @@
   sync="false"
   enabled="true"
   lastupdate=""
-  description="Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot. A picked item can also fill its group on its own.">
+  description="Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot.">
   <text language="7"
-    description="Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot. A picked item can also fill its group on its own."></text>
+    description="Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot."></text>
   <!-- French -->
   <text language="33"
-    description=""></text>
+    description="Faites un clic droit sur une tourelle ou un bouclier en éditant le chargement pour remplir tout son groupe, ou pour copier l'objet vers chaque groupe ou emplacement compatible."></text>
   <!-- Spanish -->
   <text language="34"
-    description=""></text>
+    description="Haz clic derecho en una torreta o un escudo en la pantalla de distribución para llenar todo su grupo, o para copiarlo a cada grupo o ranura compatible."></text>
   <!-- Italian -->
   <text language="39"
-    description=""></text>
+    description="Clicca con il tasto destro su una torretta o uno scudo nella schermata di configurazione per riempire l'intero gruppo, o per copiarlo in ogni gruppo o slot compatibile."></text>
   <!-- Czech -->
   <text language="42"
-    description=""></text>
+    description="Kliknutím pravým tlačítkem myši na věž nebo štít v nabídce výzbroje zaplníte celou skupinu, nebo položku zkopírujete do každé odpovídající skupiny či pozice."></text>
   <!-- English -->
   <text language="44"
-    description="Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot. A picked item can also fill its group on its own."></text>
+    description="Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot."></text>
   <!-- Polish -->
   <text language="48"
-    description=""></text>
+    description="Kliknij prawym przyciskiem myszy wieżyczkę lub osłonę w menu konfiguracji, aby wypełnić całą jej grupę albo skopiować ją do każdej pasującej grupy lub miejsca."></text>
   <!-- German -->
   <text language="49"
-    description=""></text>
+    description="Rechtsklicke beim Bearbeiten der Ausrüstung auf einen Geschützturm oder Schild, um seine ganze Gruppe zu füllen oder ihn in jede passende Gruppe oder jeden passenden Slot zu kopieren."></text>
   <!-- Portuguese -->
   <text language="55"
-    description=""></text>
+    description="Clique com o botão direito em uma torre ou escudo na tela de carregamento para preencher todo o seu grupo, ou para copiá-lo para cada grupo ou espaço compatível."></text>
   <!-- Japanese -->
   <text language="81"
-    description=""></text>
+    description="兵装画面でタレットまたはシールドを右クリックすると、そのグループ全体を満たしたり、適合するすべてのグループやスロットにコピーしたりできます。"></text>
   <!-- Korean -->
   <text language="82"
-    description=""></text>
+    description="로드아웃 화면에서 터렛이나 보호막을 우클릭하면 해당 그룹 전체를 채우거나, 알맞은 모든 그룹이나 슬롯에 복사할 수 있습니다."></text>
   <!-- Chinese Simplified -->
   <text language="86"
-    description=""></text>
+    description="在配置界面中右键点击炮塔或护盾，即可填满其整个编组，或将其复制到所有匹配的编组或插槽。"></text>
   <!-- Chinese Traditional -->
   <text language="88"
-    description=""></text>
+    description="在配置介面中於炮塔或護盾上按滑鼠右鍵，即可填滿其整個編組，或將其複製到所有匹配的編組或插槽。"></text>
   <!-- Turkish -->
   <text language="90"
-    description=""></text>
+    description="Teçhizat ekranında bir taret veya kalkana sağ tıklayarak tüm grubunu doldurun ya da onu uyumlu her gruba veya boşluğa kopyalayın."></text>
   <!-- Bulgarian -->
   <text language="359"
-    description=""></text>
+    description="Кликнете с десния бутон на мишката върху кула или щит в менюто за оборудване, за да запълните цялата група или да копирате оборудването във всяка съответна група или слот."></text>
   <!-- Ukrainian -->
   <text language="380"
-    description=""></text>
+    description="Клацніть правою кнопкою миші на башті чи щиті в меню конфігурації, щоб заповнити всю групу або скопіювати обладнання в кожну відповідну групу чи слот."></text>
   <dependency version="800"></dependency>
   <dependency id="ws_2042901274" optional="false" name="SirNukes Mod Support APIs" version="195"></dependency>
   <dependency id="ws_3715253556" optional="false" name="Options Helper" version="110"></dependency>
   <dependency id="ws_3770927339" optional="false" name="Print Extension List" version="100"></dependency>
   <dependency id="ws_3823580916" optional="false" name="Lua Log API" version="100"></dependency>
-  <dependency id="kuerteeUIExtensionsAndHUD" optional="true" name="kuertee UI Extensions and HUD"></dependency>
-  <dependency id="ws_3477279743" optional="true" name="UI Extensions and HUD"></dependency>
 </content>
