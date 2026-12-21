@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<content
+  id="ws_3860654449"
+  name="Full Slot Groups"
+  author="Chem O`Dun"
+  version="100"
+  date="2026-12-21"
+  save="false"
+  sync="false"
+  enabled="true"
+  lastupdate=""
+  description="Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot. A picked item can also fill its group on its own.">
+  <text language="7"
+    description="Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot. A picked item can also fill its group on its own."></text>
+  <!-- French -->
+  <text language="33"
+    description=""></text>
+  <!-- Spanish -->
+  <text language="34"
+    description=""></text>
+  <!-- Italian -->
+  <text language="39"
+    description=""></text>
+  <!-- Czech -->
+  <text language="42"
+    description=""></text>
+  <!-- English -->
+  <text language="44"
+    description="Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot. A picked item can also fill its group on its own."></text>
+  <!-- Polish -->
+  <text language="48"
+    description=""></text>
+  <!-- German -->
+  <text language="49"
+    description=""></text>
+  <!-- Portuguese -->
+  <text language="55"
+    description=""></text>
+  <!-- Japanese -->
+  <text language="81"
+    description=""></text>
+  <!-- Korean -->
+  <text language="82"
+    description=""></text>
+  <!-- Chinese Simplified -->
+  <text language="86"
+    description=""></text>
+  <!-- Chinese Traditional -->
+  <text language="88"
+    description=""></text>
+  <!-- Turkish -->
+  <text language="90"
+    description=""></text>
+  <!-- Bulgarian -->
+  <text language="359"
+    description=""></text>
+  <!-- Ukrainian -->
+  <text language="380"
+    description=""></text>
+  <dependency version="800"></dependency>
+  <dependency id="ws_2042901274" optional="false" name="SirNukes Mod Support APIs" version="195"></dependency>
+  <dependency id="ws_3715253556" optional="false" name="Options Helper" version="110"></dependency>
+  <dependency id="ws_3770927339" optional="false" name="Print Extension List" version="100"></dependency>
+  <dependency id="ws_3823580916" optional="false" name="Lua Log API" version="100"></dependency>
+  <dependency id="kuerteeUIExtensionsAndHUD" optional="true" name="kuertee UI Extensions and HUD"></dependency>
+  <dependency id="ws_3477279743" optional="true" name="UI Extensions and HUD"></dependency>
+</content>

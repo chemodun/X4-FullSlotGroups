@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full Slot Groups - English text, page 1972092456 -->
+<diff>
+  <add sel="/language">
+    <page id="1972092456" title="Full Slot Groups" descr="" voice="no">
+      <!-- mod identity -->
+      <t id="1">Full Slot Groups</t>
+      <t id="2">Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot. A picked item can also fill its group on its own.</t>
+
+      <!-- Section: right-click actions (100) -->
+      <t id="100">Fill this group</t>
+      <t id="101">Fill matching groups</t>
+      <t id="102">Fill matching groups, with replace</t>
+      <t id="103">Copy to matching groups</t>
+      <t id="104">Copy to matching groups, with replace</t>
+      <t id="105">Fill matching groups globally</t>
+      <t id="106">Fill matching groups globally, with replace</t>
+      <t id="107">Copy to matching groups globally</t>
+      <t id="108">Copy to matching groups globally, with replace</t>
+      <t id="110">This item in every slot of this group.</t>
+      <t id="111">This item in every slot of this group and of every other group of this tab it fits. A group with another item keeps it.</t>
+      <t id="112">This item in every slot of this group and of every other group of this tab it fits, replacing what they hold.</t>
+      <t id="113">This group's item and count go to every other group of this tab it fits. A group with another item keeps it, one with this item never gets fewer.</t>
+      <t id="114">This group's item and count go to every other group of this tab it fits, replacing what they hold.</t>
+      <t id="115">This item in this slot and in every other empty slot it fits.</t>
+      <t id="116">This item in this slot and in every other slot it fits, replacing what they hold.</t>
+      <t id="117">This item in every other empty slot it fits.</t>
+      <t id="118">This item in every other slot it fits, replacing what they hold.</t>
+      <t id="120">Fill matching slots</t>
+      <t id="121">Fill matching slots, with replace</t>
+      <t id="122">Copy to matching slots</t>
+      <t id="123">Copy to matching slots, with replace</t>
+      <t id="130">This item in every slot of this group and of every other group it fits, in Turret Groups and Engine Groups alike. A group with another item keeps it.</t>
+      <t id="131">This item in every slot of this group and of every other group it fits, in Turret Groups and Engine Groups alike, replacing what they hold.</t>
+      <t id="132">This group's item and count go to every other group it fits, in Turret Groups and Engine Groups alike. A group with another item keeps it, one with this item never gets fewer.</t>
+      <t id="133">This group's item and count go to every other group it fits, in Turret Groups and Engine Groups alike, replacing what they hold.</t>
+
+      <!-- Section: Loadout (90000) -->
+      <t id="90000">Loadout</t>
+      <t id="90001">Automatic group fill</t>
+      <t id="90002">What a turret or shield group of a ship or a station module gets when an item is picked for it with a left click. "{1972092456,90003}": one slot, as without this extension. "{1972092456,90004}": an empty group gets the item in all its slots. "{1972092456,90005}": also a group that changes to another item. The right-click actions work in every mode.</t>
+      <t id="90003">Off</t>
+      <t id="90004">Fill empty groups</t>
+      <t id="90005">Always fill</t>
+
+      <!-- Section: Debug (90900) -->
+      <t id="90900">Debug</t>
+      <t id="90910">Debug Level</t>
+      <t id="90911">None</t>
+      <t id="90912">Debug</t>
+      <t id="90913">Trace</t>
+    </page>
+  </add>
+</diff>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon name="full_slot_groups" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../ui/core/addon.xsd">
+  <environment type="menus">
+    <dependency name="ego_detailmonitor" />
+    <dependency name="lua_log_api" />
+    <file name="ui/full_slot_groups.lua" />
+  </environment>
+</addon>
