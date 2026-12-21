@@ -1,0 +1,120 @@
+[size=140][u]Full Slot Groups[/u][/size]
+
+Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot.
+
+[size=130][u]Features[/u][/size]
+[list]
+[*] [b]Fill a group[/b]: right-click a turret or shield of a turret or shield group and pick [b]Fill this group[/b]: the group gets it in all its slots at once instead of one.
+[*] [b]Fill matching groups[/b]: on an item the group does not hold yet, fills the group and every other group of the same tab the item fits; [b]with replace[/b] also takes the groups that hold another item.
+[*] [b]Copy to matching groups[/b]: on the item a group already holds, copies the item and its count to every other group of the same tab it fits; [b]with replace[/b] also takes the groups that hold another item.
+[*] [b]Globally[/b]: a shield fits the groups under [b]Turret Groups[/b] and under [b]Engine Groups[/b] alike. The [b]globally[/b] entries take the groups of both tabs; they are offered only when the item fits a group of the other tab.
+[*] [b]Single slots[/b]: for the guns, turrets and shields outside groups, right-click the item a slot holds and pick [b]Copy to matching slots[/b] to put it into every other empty slot it fits, or [b]with replace[/b] for every slot it fits. On an empty slot any item offers [b]Fill matching slots[/b]: this slot and the other slots in one step.
+[*] [b]Only what applies[/b]: the matching entries appear only when another group or slot takes the item.
+[*] [b]Station modules too[/b]: the group actions work in the loadout of a station module in the build menu.
+[*] [b]One step back[/b]: in the ship loadout screen, [b]Undo[/b] takes a whole action back in one press.
+[*] Works wherever the game's loadout screen is used: buying a ship at a shipyard, upgrading at a wharf or equipment dock, and the station build menu.
+[*] [b]Works with SW Interworlds[/b]: tested in the [url=https://www.nexusmods.com/x4foundations/mods/349]X4 Star Wars Interworlds (SWI)[/url] total conversion, version 0.91.
+[/list]
+[size=130][u]Limitations[/u][/size]
+[list]
+[*] Without [b]globally[/b] an action stays in the tab it was picked in: a shield picked under [b]Turret Groups[/b] leaves the engine groups as they are.
+[*] Without [b]with replace[/b] nothing already planned is removed: a group or slot holding another item keeps it, and a group holding the same item only gets more.
+[*] Only what a slot or group can take at that place is filled in, as for a click: an item the shipyard does not sell or you have no licence for is left out, and an installed item it cannot sell again stays at its installed count.
+[*] Slots and groups with a modded weapon or shield are left as they are, as are slots holding an item the game asks about before removing it.
+[*] Missile launcher slots the game shows as one entry are left to the game.
+[*] Engines and thrusters have no actions: the game already sets them for all their slots at once.
+[*] The actions sit in the item's right-click menu, under [b]Encyclopedia[/b]: like that menu, they are not offered in the custom game start editor.
+[/list]
+[size=130][u]Requirements[/u][/size]
+[list]
+[*] [b]X4: Foundations[/b]: Version [b]8.00[/b] or higher.
+[*] [b]Mod Support APIs[/b]: Version [b]1.95[/b] or higher by [url=https://next.nexusmods.com/profile/sirnukes?gameId=2659]SirNukes[/url].
+[list]
+[*] Available on Steam: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2042901274]SirNukes Mod Support APIs[/url]
+[*] Available on Nexus Mods: [url=https://www.nexusmods.com/x4foundations/mods/503]Mod Support APIs[/url]
+[/list]
+[*] [b]Options Helper[/b]: Version [b]1.10[/b] or higher by [url=https://next.nexusmods.com/profile/ChemODun/mods?gameId=2659]Chem O`Dun[/url].
+[list]
+[*] Available on Steam: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3715253556]Options Helper[/url]
+[*] Available on Nexus Mods: [url=https://www.nexusmods.com/x4foundations/mods/2089]Options Helper[/url]
+[/list]
+[*] [b]Print Extension List[/b]: Version [b]1.00[/b] or higher by [url=https://next.nexusmods.com/profile/ChemODun/mods?gameId=2659]Chem O`Dun[/url].
+[list]
+[*] Available on Steam: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3770927339]Print Extension List[/url]
+[*] Available on Nexus Mods: [url=https://www.nexusmods.com/x4foundations/mods/2191]Print Extension List[/url]
+[/list]
+[*] [b]Lua Log API[/b]: Version [b]1.00[/b] or higher by [url=https://next.nexusmods.com/profile/ChemODun/mods?gameId=2659]Chem O`Dun[/url].
+[list]
+[*] Available on Steam: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3823580916]Lua Log API[/url]
+[*] Available on Nexus Mods: [url=https://www.nexusmods.com/x4foundations/mods/2473]Lua Log API[/url]
+[/list]
+[/list]
+[size=130][u]Installation[/u][/size]
+
+You can download the latest version via Steam client - [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3860654449]Full Slot Groups[/url]
+Or you can do it via the Nexus Mods - [url=https://www.nexusmods.com/x4foundations/mods/2694]Full Slot Groups[/url]
+
+[size=130][u]Save state[/u][/size]
+
+[b]No[/b] (removing the extension does not break saves).
+
+[size=130][u]Usage[/u][/size]
+
+Open the loadout of a ship or of a station module as usual, select a group or a slot, and right-click an item card. The actions are listed under [b]Encyclopedia[/b]; one that would change nothing is greyed out. Change any slot or count afterwards as without this extension.
+
+On an item the group does not hold yet, the menu offers [b]Fill this group[/b] and the [b]Fill matching groups[/b] entries. A medium shield also fits the XL1 group under [b]Engine Groups[/b] of the Colossus, so the two [b]globally[/b] entries are offered as well:
+
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/group_fill_menu.png[/img][/spoiler]
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/panel_group_fill_menu.png[/img][/spoiler]
+
+[b]Fill matching groups[/b] on a Beam turret puts two Beam turrets into each of the seven empty M groups in one step; M3, which already holds Plasma turrets, keeps them:
+
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/groups_filled.png[/img][/spoiler]
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/panel_groups_filled.png[/img][/spoiler]
+
+On the item a group already holds, the [b]Copy to matching groups[/b] entries copy the group's item and count to the other groups. [b]Fill this group[/b] is greyed out here, as M1 is already full:
+
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/group_copy_menu.png[/img][/spoiler]
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/panel_group_copy_menu.png[/img][/spoiler]
+
+For slots outside the groups, such as the three extra-large shield slots of the Colossus, any item on an empty slot offers [b]Fill matching slots[/b]:
+
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/slot_fill_menu.png[/img][/spoiler]
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/panel_slot_fill_menu.png[/img][/spoiler]
+
+On the item a slot holds, [b]Copy to matching slots[/b] puts it into the other slots:
+
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/slot_copy_menu.png[/img][/spoiler]
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/panel_slot_copy_menu.png[/img][/spoiler]
+
+The group actions work the same way in the loadout of a station module. A station has no engine groups, so no [b]globally[/b] entry is offered there:
+
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/station_fill_menu.png[/img][/spoiler]
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/panel_station_fill_menu.png[/img][/spoiler]
+
+[size=130][u]Options[/u][/size]
+
+The [b]Full Slot Groups[/b] page in [b]Extension Options[/b] holds the debug level for the game log: [b]None[/b], [b]Debug[/b] (one line per action) or [b]Trace[/b] (one line per changed group or slot).
+
+[spoiler][img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/options_page.png[/img][/spoiler]
+
+[size=130][u]Credits[/u][/size]
+[list]
+[*] Author: Chem O`Dun, on [url=https://next.nexusmods.com/profile/ChemODun/mods?gameId=2659]Nexus Mods[/url] and [url=https://steamcommunity.com/id/chemodun/myworkshopfiles/?appid=392160]Steam Workshop[/url]
+[*] [i]"X4: Foundations"[/i] is a trademark of [url=https://www.egosoft.com]Egosoft[/url].
+[/list]
+[size=130][u]Acknowledgements[/u][/size]
+[list]
+[*] [url=https://www.egosoft.com]EGOSOFT[/url] - for the X series.
+[*] [url=https://next.nexusmods.com/profile/sirnukes?gameId=2659]SirNukes[/url] - for the Mod Support APIs that power the Options page.
+[*] [url=https://www.nexusmods.com/profile/bonesbro]bonesbro[/url] - for the idea of the mod itself.
+[/list]
+[size=130][u]Changelog[/u][/size]
+
+[size=125][u][1.00] - 2026-12-22[/u][/size]
+[list]
+[*] [b]Added[/b]
+[list]
+[*] Initial public version
+[/list]
+[/list]
