@@ -103,7 +103,7 @@ The **Full Slot Groups** page in **Extension Options** holds the debug level for
 
 ## Changelog
 
-### [1.00] - 2026-12-21
+### [1.00] - 2026-12-22
 
 - **Added**
   - Initial public version
