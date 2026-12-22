@@ -19,14 +19,14 @@ local PAGE = 1972092456
 -- single slot types with actions; vanilla already sets engines and thrusters as one
 local SLOT_TYPES = { weapon = true, turret = true, shield = true }
 
--- current: only on the card of the item the group or slot holds; other: only on any other card;
+-- current: only on the card of the item the group or slot holds; unfilled: not when the group is full of the card's item;
 -- empty: only when the slot holds nothing; matching: other groups or slots of this tab; global: both group tabs
 local GROUP_ENTRIES = {
   { text = 100, hint = 110, fill = true },
-  { text = 101, hint = 111, fill = true, matching = true, other = true },
-  { text = 102, hint = 112, fill = true, matching = true, replace = true, other = true },
-  { text = 105, hint = 130, fill = true, matching = true, global = true, other = true },
-  { text = 106, hint = 131, fill = true, matching = true, replace = true, global = true, other = true },
+  { text = 101, hint = 111, fill = true, matching = true, unfilled = true },
+  { text = 102, hint = 112, fill = true, matching = true, replace = true, unfilled = true },
+  { text = 105, hint = 130, fill = true, matching = true, global = true, unfilled = true },
+  { text = 106, hint = 131, fill = true, matching = true, replace = true, global = true, unfilled = true },
   { text = 103, hint = 113, matching = true, current = true },
   { text = 104, hint = 114, matching = true, replace = true, current = true },
   { text = 107, hint = 132, matching = true, current = true, global = true },
@@ -39,6 +39,17 @@ local SLOT_ENTRIES = {
   { text = 122, hint = 117, matching = true, current = true },
   { text = 123, hint = 118, matching = true, replace = true, current = true },
 }
+-- on vanilla's empty card; clear: this group or slot and the matching ones lose their items
+local EMPTY_GROUP_ENTRIES = {
+  { text = 124, hint = 134, clear = true, matching = true },
+  { text = 125, hint = 135, clear = true, matching = true, global = true },
+}
+local EMPTY_SLOT_ENTRIES = {
+  { text = 126, hint = 136, clear = true, matching = true },
+}
+
+-- how each menu marks its empty card
+local EMPTY_CARD_IDS = { [SHIP_MENU] = "shipconfig_upgrade_empty", [STATION_MENU] = "groupedslot_" }
 
 ---@class FullSlotGroups
 local fsg = {
@@ -85,6 +96,13 @@ local function contains(list, value)
   return false
 end
 
+local function shareItem(a, b)
+  for _, macro in ipairs(a.possiblemacros or {}) do
+    if contains(b.possiblemacros, macro) then return true end
+  end
+  return false
+end
+
 local function findWare(menu, utype, macro)
   local j = menu.findUpgradeMacro(utype, macro)
   return j and menu.upgradewares[utype][j]
@@ -123,17 +141,38 @@ local function isEngineGroup(group)
   return group.engine ~= nil and (group.engine.total or 0) > 0
 end
 
--- whether another group of this tab, and a group of the other tab, can take the item
+-- whether a group can be emptied together with the source group: they take a common item, and no mod is installed
+function fsg.GroupClears(menu, gtype, source, info)
+  if not info or (info.total or 0) == 0 or not shareItem(source, info) then return false end
+  return not (isShip(menu) and menu.checkMod(gtype, info.currentcomponent, true))
+end
+
+-- whether another group of this tab, and a group of the other tab, can take the item, or be emptied for macro ""
 function fsg.GroupReach(menu, utype, index, macro)
   local gtype = Helper.findUpgradeType(utype).grouptype
-  local engine = isEngineGroup(menu.groups[index])
+  local source = menu.groups[index]
+  local engine = isEngineGroup(source)
   local inTab, otherTab = false, false
   for g, group in ipairs(menu.groups) do
-    if g ~= index and fsg.GroupCap(menu, gtype, group[gtype], macro) > 0 then
-      if isEngineGroup(group) == engine then inTab = true else otherTab = true end
+    if g ~= index then
+      local reaches
+      if macro == "" then
+        reaches = fsg.GroupClears(menu, gtype, source[gtype], group[gtype])
+      else
+        reaches = fsg.GroupCap(menu, gtype, group[gtype], macro) > 0
+      end
+      if reaches then
+        if isEngineGroup(group) == engine then inTab = true else otherTab = true end
+      end
     end
   end
   return inTab, otherTab
+end
+
+-- count of sourceTotal in the same proportion for a group of total slots: to the nearest, at least 1 unless count is 0
+function fsg.Proportion(count, sourceTotal, total)
+  if count == 0 then return 0 end
+  return math.max(1, math.floor(count * total / sourceTotal + 0.5))
 end
 
 -- Without replace nothing planned goes away: a group with another item is skipped, one with this item only grows.
@@ -141,7 +180,7 @@ end
 function fsg.GroupChanges(menu, action)
   local gtype = Helper.findUpgradeType(action.utype).grouptype
   local plan = planOf(menu)[action.utype]
-  local count = action.fill and math.huge or plan[action.index].count
+  local sourceCount, sourceTotal = plan[action.index].count, menu.groups[action.index][gtype].total
   local engine = isEngineGroup(menu.groups[action.index])
   local changes = {}
   for g, group in ipairs(menu.groups) do
@@ -149,7 +188,10 @@ function fsg.GroupChanges(menu, action)
     local source = g == action.index
     local inScope = action.global or isEngineGroup(group) == engine
     if entry and inScope and ((source and action.fill) or (not source and action.matching)) then
-      local want = math.min(count, fsg.GroupCap(menu, gtype, group[gtype], action.macro))
+      local want = fsg.GroupCap(menu, gtype, group[gtype], action.macro)
+      if want > 0 and not action.fill then
+        want = math.min(want, fsg.Proportion(sourceCount, sourceTotal, group[gtype].total))
+      end
       if want > 0 then
         local target
         if source or action.replace or entry.macro == "" then
@@ -166,6 +208,23 @@ function fsg.GroupChanges(menu, action)
   return changes
 end
 
+-- the source group and every group that is emptied with it
+function fsg.GroupClearChanges(menu, action)
+  local gtype = Helper.findUpgradeType(action.utype).grouptype
+  local plan = planOf(menu)[action.utype]
+  local source = menu.groups[action.index]
+  local engine = isEngineGroup(source)
+  local changes = {}
+  for g, group in ipairs(menu.groups) do
+    local entry = plan[g]
+    local inScope = action.global or isEngineGroup(group) == engine
+    if entry and entry.macro ~= "" and inScope and fsg.GroupClears(menu, gtype, source[gtype], group[gtype]) then
+      table.insert(changes, { index = g, count = 0 })
+    end
+  end
+  return changes
+end
+
 -- vanilla's tests for a single slot card: fits, no weapon mod, licence and stock (an installed item needs neither)
 function fsg.SlotUsable(menu, utype, slot, macro)
   if not contains(slot.possiblemacros, macro) then return false end
@@ -176,13 +235,26 @@ function fsg.SlotUsable(menu, utype, slot, macro)
   return upgradeware ~= nil and (upgradeware.isFromShipyard or (installed and slot.hasstock ~= false))
 end
 
--- whether another single slot can take the item; single slots never reach another tab
+-- whether slot i can be emptied together with the source slot: a common item, no mod, and vanilla lets it be empty
+function fsg.SlotClears(menu, utype, source, i)
+  local slot = menu.slots[utype][i]
+  if not shareItem(source, slot) or menu.checkMod(utype, slot.component) then return false end
+  return not C.IsSlotMandatory(menu.object, 0, menu.macro, false, utype, i)
+end
+
+-- whether another single slot can take the item, or be emptied for macro ""; single slots never reach another tab
 function fsg.SlotReach(menu, utype, index, macro)
   local slots = menu.slots[utype]
   local merged = slots.mergedslotindices or {}
   for i, slot in ipairs(slots) do
-    if i ~= index and not slot.isgroup and not merged[i] and fsg.SlotUsable(menu, utype, slot, macro) then
-      return true, false
+    if i ~= index and not slot.isgroup and not merged[i] then
+      local reaches
+      if macro == "" then
+        reaches = fsg.SlotClears(menu, utype, slots[index], i)
+      else
+        reaches = fsg.SlotUsable(menu, utype, slot, macro)
+      end
+      if reaches then return true, false end
     end
   end
   return false, false
@@ -210,9 +282,26 @@ function fsg.SlotChanges(menu, action)
   return changes
 end
 
+-- as in SlotChanges, merged slots only go as the source and a volatile item stays
+function fsg.SlotClearChanges(menu, action)
+  local slots, plan = menu.slots[action.utype], menu.upgradeplan[action.utype]
+  local merged = slots.mergedslotindices or {}
+  local changes = {}
+  for i, slot in ipairs(slots) do
+    local current = plan[i] and plan[i].macro or ""
+    local inScope = i == action.index or (not slot.isgroup and not merged[i])
+    if current ~= "" and inScope and not isVolatile(menu, action.utype, current) then
+      if fsg.SlotClears(menu, action.utype, slots[action.index], i) then table.insert(changes, { index = i }) end
+    end
+  end
+  return changes
+end
+
 function fsg.Changes(menu, action)
-  if action.kind == "group" then return fsg.GroupChanges(menu, action) end
-  return fsg.SlotChanges(menu, action)
+  if action.kind == "group" then
+    return action.clear and fsg.GroupClearChanges(menu, action) or fsg.GroupChanges(menu, action)
+  end
+  return action.clear and fsg.SlotClearChanges(menu, action) or fsg.SlotChanges(menu, action)
 end
 
 -- *** applying an action ***
@@ -280,7 +369,7 @@ local function refresh(menu)
 end
 
 local function actionName(action)
-  return string.format("%s %s%s%s%s", action.utype, action.fill and "fill" or "copy",
+  return string.format("%s %s%s%s%s", action.utype, action.clear and "empty" or action.fill and "fill" or "copy",
     action.matching and " matching" or "", action.global and " global" or "", action.replace and " replace" or "")
 end
 
@@ -310,32 +399,36 @@ end
 
 -- *** context menu ***
 
--- the actions for the card right-clicked, each with the number of groups or slots it would change
-function fsg.ContextActions(menu)
+-- the actions for a card, the right-clicked one by default, each with the number of groups or slots it would change;
+-- macro "" is the empty card
+function fsg.ContextActions(menu, card)
   local actions = {}
-  local card, index = menu.selectedUpgrade, menu.currentSlot
-  if menu.isReadOnly or type(card) ~= "table" or (card.macro or "") == "" or not index then return actions end
+  card = card or menu.selectedUpgrade
+  local index = menu.currentSlot
+  if menu.isReadOnly or type(card) ~= "table" or not card.macro or not index then return actions end
   local upgradetype = Helper.findUpgradeType(card.type)
   if not upgradetype or upgradetype.mergeslots then return actions end
+  local clear = card.macro == ""
   local kind, list, entry
   if upgradetype.supertype == "group" then
     entry = menu.groups[index] and planOf(menu)[card.type] and planOf(menu)[card.type][index]
-    kind, list = "group", GROUP_ENTRIES
+    kind, list = "group", clear and EMPTY_GROUP_ENTRIES or GROUP_ENTRIES
   elseif isShip(menu) and upgradetype.supertype == "macro" and SLOT_TYPES[card.type] then
     local slot = menu.slots[card.type] and menu.slots[card.type][index]
     entry = slot and not slot.isgroup and menu.upgradeplan[card.type][index]
-    kind, list = "slot", SLOT_ENTRIES
+    kind, list = "slot", clear and EMPTY_SLOT_ENTRIES or SLOT_ENTRIES
   end
   if not entry or not list then return actions end
   local current, empty = entry.macro == card.macro, entry.macro == ""
+  local full = current and (kind == "slot" or entry.count >= menu.groups[index][upgradetype.grouptype].total)
   -- matching entries only where another group or slot takes the item, global ones only for the other tab
   local reach = kind == "group" and fsg.GroupReach or fsg.SlotReach
   local inTab, otherTab = reach(menu, card.type, index, card.macro)
   for _, def in ipairs(list) do
     local reaches = not def.matching or (def.global and otherTab) or (not def.global and inTab)
-    if (not def.current or current) and (not def.other or not current) and (not def.empty or empty) and reaches then
+    if (not def.current or current) and (not def.unfilled or not full) and (not def.empty or empty) and reaches then
       local action = { kind = kind, utype = card.type, index = index, macro = card.macro, fill = def.fill,
-        matching = def.matching, replace = def.replace, global = def.global,
+        matching = def.matching, replace = def.replace, global = def.global, clear = def.clear,
         text = ReadText(PAGE, def.text), hint = ReadText(PAGE, def.hint) }
       action.count = #fsg.Changes(menu, action)
       table.insert(actions, action)
@@ -345,6 +438,8 @@ function fsg.ContextActions(menu)
 end
 
 function fsg.AddContextRows(menu, frame, ftable, actions)
+  -- the empty card has no Encyclopedia entry to open
+  if menu.selectedUpgrade.macro == "" and #ftable.rows == 2 then table.remove(ftable.rows) end
   for _, action in ipairs(actions) do
     local active = action.count > 0
     local row = ftable:addRow(true, { fixed = true })
@@ -436,6 +531,68 @@ local function hookContext(menu)
   end
 end
 
+-- *** the empty card ***
+
+-- the types of the empty cards of a page, in their order: vanilla gives each section that can be empty one card
+local function emptyCardTypes(menu)
+  local mode = menu.upgradetypeMode
+  if isShip(menu) and SLOT_TYPES[mode] then return { mode } end
+  local types = {}
+  local group = (isShip(menu) or menu.loadoutMode) and menu.groups and menu.groups[menu.currentSlot]
+  if group and (mode == "turretgroup" or mode == "enginegroup") then
+    for _, upgradetype in ipairs(Helper.upgradetypes) do
+      if upgradetype.supertype == "group" and upgradetype.allowempty and group[upgradetype.grouptype].total > 0 then
+        table.insert(types, upgradetype.type)
+      end
+    end
+  end
+  return types
+end
+
+-- Vanilla's empty card has no right click: it gets the one of the item cards, unless it would open no entry.
+function fsg.AddEmptyCardClicks(menu, frame, first)
+  local cards = {}
+  for i = first, #frame.content do
+    for _, row in ipairs(frame.content[i].rows or {}) do
+      for _, cell in ipairs(row) do
+        if cell.type == "button" and cell.properties.helpOverlayID == EMPTY_CARD_IDS[menu.name] then table.insert(cards, cell) end
+      end
+    end
+  end
+  if #cards == 0 then return end
+  local types = emptyCardTypes(menu)
+  if #cards ~= #types then
+    fsg.Debug("%s empty cards for %s types on the %s page, no right click on them", #cards, #types, tostring(menu.upgradetypeMode))
+    return
+  end
+  for i, cell in ipairs(cards) do
+    local card = { type = types[i], name = ReadText(1001, 7906), macro = "" }
+    cell.handlers.onRightClick = function(...)
+      local ok, actions = pcall(fsg.ContextActions, menu, card)
+      if not ok then
+        fsg.Error("empty card actions failed: %s", tostring(actions))
+      elseif #actions > 0 then
+        return menu.buttonInteract(card, ...)
+      end
+    end
+  end
+end
+
+local function hookEmptyCards(menu)
+  local name = isShip(menu) and "displaySlots" or "displayModules"
+  local display = menu[name]
+  if type(display) ~= "function" then
+    fsg.Error("%s: %s not found, no right click on the empty card", menu.name, name)
+    return
+  end
+  menu[name] = function(frame, ...)
+    local first = #frame.content + 1
+    display(frame, ...)
+    local ok, err = pcall(fsg.AddEmptyCardClicks, menu, frame, first)
+    if not ok then fsg.Error("empty card right click failed: %s", tostring(err)) end
+  end
+end
+
 -- *** init ***
 
 local function findMenu(name)
@@ -450,7 +607,10 @@ local function init()
   fsg.ReadConfig()
   for _, name in ipairs({ SHIP_MENU, STATION_MENU }) do
     local menu = findMenu(name)
-    if menu then hookContext(menu) end
+    if menu then
+      hookContext(menu)
+      hookEmptyCards(menu)
+    end
   end
 end
 

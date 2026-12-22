@@ -20,8 +20,8 @@
       <t id="110">Ten przedmiot w każdym miejscu tej grupy.</t>
       <t id="111">Ten przedmiot w każdym miejscu tej grupy i każdej innej grupy w tej zakładce, do której pasuje. Grupa z innym przedmiotem zachowuje swój przedmiot.</t>
       <t id="112">Ten przedmiot w każdym miejscu tej grupy i każdej innej grupy w tej zakładce, do której pasuje, zastępując ich zawartość.</t>
-      <t id="113">Przedmiot tej grupy wraz z liczbą sztuk trafia do każdej innej grupy w tej zakładce, do której pasuje. Grupa z innym przedmiotem zachowuje swój przedmiot, a grupa z tym przedmiotem nigdy nie otrzyma mniej sztuk.</t>
-      <t id="114">Przedmiot tej grupy wraz z liczbą sztuk trafia do każdej innej grupy w tej zakładce, do której pasuje, zastępując ich zawartość.</t>
+      <t id="113">Przedmiot tej grupy trafia do każdej innej grupy w tej zakładce, do której pasuje, w tej samej proporcji \(2 z 4 staje się 1 z 2\). Grupa z innym przedmiotem zachowuje swój przedmiot, a grupa z tym przedmiotem nigdy nie otrzyma mniej sztuk.</t>
+      <t id="114">Przedmiot tej grupy trafia do każdej innej grupy w tej zakładce, do której pasuje, w tej samej proporcji \(2 z 4 staje się 1 z 2\), zastępując ich zawartość.</t>
       <t id="115">Ten przedmiot w tym miejscu i w każdym innym pustym miejscu, do którego pasuje.</t>
       <t id="116">Ten przedmiot w tym miejscu i w każdym innym miejscu, do którego pasuje, zastępując ich zawartość.</t>
       <t id="117">Ten przedmiot w każdym innym pustym miejscu, do którego pasuje.</t>
@@ -30,10 +30,16 @@
       <t id="121">Wypełnij pasujące miejsca, z zastąpieniem</t>
       <t id="122">Kopiuj do pasujących miejsc</t>
       <t id="123">Kopiuj do pasujących miejsc, z zastąpieniem</t>
+      <t id="124">Opróżnij pasujące grupy</t>
+      <t id="125">Opróżnij pasujące grupy globalnie</t>
+      <t id="126">Opróżnij pasujące miejsca</t>
       <t id="130">Ten przedmiot w każdym miejscu tej grupy i każdej innej grupy, do której pasuje, w zakładkach Grupy wieżyczek i Grupy silnika. Grupa z innym przedmiotem zachowuje swój przedmiot.</t>
       <t id="131">Ten przedmiot w każdym miejscu tej grupy i każdej innej grupy, do której pasuje, w zakładkach Grupy wieżyczek i Grupy silnika, zastępując ich zawartość.</t>
-      <t id="132">Przedmiot tej grupy wraz z liczbą sztuk trafia do każdej innej grupy, do której pasuje, w zakładkach Grupy wieżyczek i Grupy silnika. Grupa z innym przedmiotem zachowuje swój przedmiot, a grupa z tym przedmiotem nigdy nie otrzyma mniej sztuk.</t>
-      <t id="133">Przedmiot tej grupy wraz z liczbą sztuk trafia do każdej innej grupy, do której pasuje, w zakładkach Grupy wieżyczek i Grupy silnika, zastępując ich zawartość.</t>
+      <t id="132">Przedmiot tej grupy trafia do każdej innej grupy, do której pasuje, w zakładkach Grupy wieżyczek i Grupy silnika, w tej samej proporcji \(2 z 4 staje się 1 z 2\). Grupa z innym przedmiotem zachowuje swój przedmiot, a grupa z tym przedmiotem nigdy nie otrzyma mniej sztuk.</t>
+      <t id="133">Przedmiot tej grupy trafia do każdej innej grupy, do której pasuje, w zakładkach Grupy wieżyczek i Grupy silnika, w tej samej proporcji \(2 z 4 staje się 1 z 2\), zastępując ich zawartość.</t>
+      <t id="134">Ten rodzaj przedmiotu zostaje usunięty z tej grupy i z każdej innej grupy w tej zakładce, do której pasuje.</t>
+      <t id="135">Ten rodzaj przedmiotu zostaje usunięty z tej grupy i z każdej innej grupy, do której pasuje, w zakładkach Grupy wieżyczek i Grupy silnika.</t>
+      <t id="136">Ten rodzaj przedmiotu zostaje usunięty z tego miejsca i z każdego innego miejsca, do którego pasuje.</t>
 
       <!-- Section: Debug (90900) -->
       <t id="90900">Debugowanie</t>

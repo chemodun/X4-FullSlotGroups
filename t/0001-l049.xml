@@ -20,8 +20,8 @@
       <t id="110">Dieser Gegenstand kommt in jeden Slot dieser Gruppe.</t>
       <t id="111">Dieser Gegenstand kommt in jeden Slot dieser Gruppe und jeder anderen Gruppe dieses Reiters, in die er passt. Eine Gruppe mit einem anderen Gegenstand behält ihn.</t>
       <t id="112">Dieser Gegenstand kommt in jeden Slot dieser Gruppe und jeder anderen Gruppe dieses Reiters, in die er passt, und ersetzt, was dort verbaut ist.</t>
-      <t id="113">Gegenstand und Anzahl dieser Gruppe werden in jede andere Gruppe dieses Reiters übernommen, in die der Gegenstand passt. Eine Gruppe mit einem anderen Gegenstand behält ihn, eine mit diesem Gegenstand bekommt nie weniger.</t>
-      <t id="114">Gegenstand und Anzahl dieser Gruppe werden in jede andere Gruppe dieses Reiters übernommen, in die der Gegenstand passt, und ersetzen, was dort verbaut ist.</t>
+      <t id="113">Der Gegenstand dieser Gruppe wird in jede andere Gruppe dieses Reiters übernommen, in die er passt, im gleichen Verhältnis \(aus 2 von 4 wird 1 von 2\). Eine Gruppe mit einem anderen Gegenstand behält ihn, eine mit diesem Gegenstand bekommt nie weniger.</t>
+      <t id="114">Der Gegenstand dieser Gruppe wird in jede andere Gruppe dieses Reiters übernommen, in die er passt, im gleichen Verhältnis \(aus 2 von 4 wird 1 von 2\), und ersetzt, was dort verbaut ist.</t>
       <t id="115">Dieser Gegenstand kommt in diesen Slot und in jeden anderen leeren Slot, in den er passt.</t>
       <t id="116">Dieser Gegenstand kommt in diesen Slot und in jeden anderen Slot, in den er passt, und ersetzt, was dort verbaut ist.</t>
       <t id="117">Dieser Gegenstand kommt in jeden anderen leeren Slot, in den er passt.</t>
@@ -30,10 +30,16 @@
       <t id="121">Passende Slots füllen, mit Ersetzen</t>
       <t id="122">In passende Slots kopieren</t>
       <t id="123">In passende Slots kopieren, mit Ersetzen</t>
+      <t id="124">Passende Gruppen leeren</t>
+      <t id="125">Passende Gruppen global leeren</t>
+      <t id="126">Passende Slots leeren</t>
       <t id="130">Dieser Gegenstand kommt in jeden Slot dieser Gruppe und jeder anderen Gruppe, in die er passt, in Geschützturmgruppen und Antriebsgruppen gleichermaßen. Eine Gruppe mit einem anderen Gegenstand behält ihn.</t>
       <t id="131">Dieser Gegenstand kommt in jeden Slot dieser Gruppe und jeder anderen Gruppe, in die er passt, in Geschützturmgruppen und Antriebsgruppen gleichermaßen, und ersetzt, was dort verbaut ist.</t>
-      <t id="132">Gegenstand und Anzahl dieser Gruppe werden in jede andere Gruppe übernommen, in die der Gegenstand passt, in Geschützturmgruppen und Antriebsgruppen gleichermaßen. Eine Gruppe mit einem anderen Gegenstand behält ihn, eine mit diesem Gegenstand bekommt nie weniger.</t>
-      <t id="133">Gegenstand und Anzahl dieser Gruppe werden in jede andere Gruppe übernommen, in die der Gegenstand passt, in Geschützturmgruppen und Antriebsgruppen gleichermaßen, und ersetzen, was dort verbaut ist.</t>
+      <t id="132">Der Gegenstand dieser Gruppe wird in jede andere Gruppe übernommen, in die er passt, in Geschützturmgruppen und Antriebsgruppen gleichermaßen, im gleichen Verhältnis \(aus 2 von 4 wird 1 von 2\). Eine Gruppe mit einem anderen Gegenstand behält ihn, eine mit diesem Gegenstand bekommt nie weniger.</t>
+      <t id="133">Der Gegenstand dieser Gruppe wird in jede andere Gruppe übernommen, in die er passt, in Geschützturmgruppen und Antriebsgruppen gleichermaßen, im gleichen Verhältnis \(aus 2 von 4 wird 1 von 2\), und ersetzt, was dort verbaut ist.</t>
+      <t id="134">Diese Art von Gegenstand wird aus dieser Gruppe und aus jeder anderen Gruppe dieses Reiters entfernt, in die sie passt.</t>
+      <t id="135">Diese Art von Gegenstand wird aus dieser Gruppe und aus jeder anderen Gruppe entfernt, in die sie passt, in Geschützturmgruppen und Antriebsgruppen gleichermaßen.</t>
+      <t id="136">Diese Art von Gegenstand wird aus diesem Slot und aus jedem anderen Slot entfernt, in den sie passt.</t>
 
       <!-- Section: Debug (90900) -->
       <t id="90900">Debug</t>

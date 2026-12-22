@@ -20,8 +20,8 @@
       <t id="110">Bu eşya, bu grubun her boşluğuna.</t>
       <t id="111">Bu eşya, bu grubun ve bu sekmede uyduğu diğer her grubun her boşluğuna. Başka bir eşya taşıyan grup onu korur.</t>
       <t id="112">Bu eşya, bu grubun ve bu sekmede uyduğu diğer her grubun her boşluğuna, içlerindekini değiştirerek.</t>
-      <t id="113">Bu grubun eşyası ve miktarı, bu sekmede uyduğu diğer her gruba gider. Başka bir eşya taşıyan grup onu korur, bu eşyayı taşıyan grubun miktarı asla azalmaz.</t>
-      <t id="114">Bu grubun eşyası ve miktarı, bu sekmede uyduğu diğer her gruba, içlerindekini değiştirerek gider.</t>
+      <t id="113">Bu grubun eşyası, bu sekmede uyduğu diğer her gruba aynı oranda \(4'te 2, 2'de 1 olur\) gider. Başka bir eşya taşıyan grup onu korur, bu eşyayı taşıyan grubun miktarı asla azalmaz.</t>
+      <t id="114">Bu grubun eşyası, bu sekmede uyduğu diğer her gruba aynı oranda \(4'te 2, 2'de 1 olur\), içlerindekini değiştirerek gider.</t>
       <t id="115">Bu eşya, bu boşluğa ve uyduğu, dolu olmayan diğer her boşluğa.</t>
       <t id="116">Bu eşya, bu boşluğa ve uyduğu diğer her boşluğa, içlerindekini değiştirerek.</t>
       <t id="117">Bu eşya, uyduğu ve dolu olmayan diğer her boşluğa.</t>
@@ -30,10 +30,16 @@
       <t id="121">Uyumlu boşlukları değiştirerek doldur</t>
       <t id="122">Uyumlu boşluklara kopyala</t>
       <t id="123">Uyumlu boşluklara değiştirerek kopyala</t>
+      <t id="124">Uyumlu grupları boşalt</t>
+      <t id="125">Uyumlu grupları global olarak boşalt</t>
+      <t id="126">Uyumlu boşlukları boşalt</t>
       <t id="130">Bu eşya, hem Turret Groups hem de Engine Groups sekmesinde, bu grubun ve uyduğu diğer her grubun her boşluğuna. Başka bir eşya taşıyan grup onu korur.</t>
       <t id="131">Bu eşya, hem Turret Groups hem de Engine Groups sekmesinde, bu grubun ve uyduğu diğer her grubun her boşluğuna, içlerindekini değiştirerek.</t>
-      <t id="132">Bu grubun eşyası ve miktarı, hem Turret Groups hem de Engine Groups sekmesinde uyduğu diğer her gruba gider. Başka bir eşya taşıyan grup onu korur, bu eşyayı taşıyan grubun miktarı asla azalmaz.</t>
-      <t id="133">Bu grubun eşyası ve miktarı, hem Turret Groups hem de Engine Groups sekmesinde uyduğu diğer her gruba, içlerindekini değiştirerek gider.</t>
+      <t id="132">Bu grubun eşyası, hem Turret Groups hem de Engine Groups sekmesinde uyduğu diğer her gruba aynı oranda \(4'te 2, 2'de 1 olur\) gider. Başka bir eşya taşıyan grup onu korur, bu eşyayı taşıyan grubun miktarı asla azalmaz.</t>
+      <t id="133">Bu grubun eşyası, hem Turret Groups hem de Engine Groups sekmesinde uyduğu diğer her gruba aynı oranda \(4'te 2, 2'de 1 olur\), içlerindekini değiştirerek gider.</t>
+      <t id="134">Bu tür eşya, bu gruptan ve bu sekmede uyduğu diğer her gruptan kaldırılır.</t>
+      <t id="135">Bu tür eşya, hem Turret Groups hem de Engine Groups sekmesinde, bu gruptan ve uyduğu diğer her gruptan kaldırılır.</t>
+      <t id="136">Bu tür eşya, bu boşluktan ve uyduğu diğer her boşluktan kaldırılır.</t>
 
       <!-- Section: Debug (90900) -->
       <t id="90900">Hata Ayıklama</t>

@@ -20,8 +20,8 @@
       <t id="110">This item in every slot of this group.</t>
       <t id="111">This item in every slot of this group and of every other group of this tab it fits. A group with another item keeps it.</t>
       <t id="112">This item in every slot of this group and of every other group of this tab it fits, replacing what they hold.</t>
-      <t id="113">This group's item and count go to every other group of this tab it fits. A group with another item keeps it, one with this item never gets fewer.</t>
-      <t id="114">This group's item and count go to every other group of this tab it fits, replacing what they hold.</t>
+      <t id="113">This group's item goes to every other group of this tab it fits, filled in the same proportion \(2 of 4 becomes 1 of 2\). A group with another item keeps it, one with this item never gets fewer.</t>
+      <t id="114">This group's item goes to every other group of this tab it fits, filled in the same proportion \(2 of 4 becomes 1 of 2\), replacing what they hold.</t>
       <t id="115">This item in this slot and in every other empty slot it fits.</t>
       <t id="116">This item in this slot and in every other slot it fits, replacing what they hold.</t>
       <t id="117">This item in every other empty slot it fits.</t>
@@ -30,10 +30,16 @@
       <t id="121">Fill matching slots, with replace</t>
       <t id="122">Copy to matching slots</t>
       <t id="123">Copy to matching slots, with replace</t>
+      <t id="124">Empty matching groups</t>
+      <t id="125">Empty matching groups globally</t>
+      <t id="126">Empty matching slots</t>
       <t id="130">This item in every slot of this group and of every other group it fits, in Turret Groups and Engine Groups alike. A group with another item keeps it.</t>
       <t id="131">This item in every slot of this group and of every other group it fits, in Turret Groups and Engine Groups alike, replacing what they hold.</t>
-      <t id="132">This group's item and count go to every other group it fits, in Turret Groups and Engine Groups alike. A group with another item keeps it, one with this item never gets fewer.</t>
-      <t id="133">This group's item and count go to every other group it fits, in Turret Groups and Engine Groups alike, replacing what they hold.</t>
+      <t id="132">This group's item goes to every other group it fits, in Turret Groups and Engine Groups alike, filled in the same proportion \(2 of 4 becomes 1 of 2\). A group with another item keeps it, one with this item never gets fewer.</t>
+      <t id="133">This group's item goes to every other group it fits, in Turret Groups and Engine Groups alike, filled in the same proportion \(2 of 4 becomes 1 of 2\), replacing what they hold.</t>
+      <t id="134">This kind of item is removed from this group and from every other group of this tab it fits.</t>
+      <t id="135">This kind of item is removed from this group and from every other group it fits, in Turret Groups and Engine Groups alike.</t>
+      <t id="136">This kind of item is removed from this slot and from every other slot it fits.</t>
 
       <!-- Section: Debug (90900) -->
       <t id="90900">Debug</t>

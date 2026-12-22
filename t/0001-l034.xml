@@ -20,8 +20,8 @@
       <t id="110">Este artículo en cada ranura de este grupo.</t>
       <t id="111">Este artículo en cada ranura de este grupo y de todos los demás grupos de esta pestaña en los que encaje. Un grupo con otro artículo lo conserva.</t>
       <t id="112">Este artículo en cada ranura de este grupo y de todos los demás grupos de esta pestaña en los que encaje, reemplazando lo que tengan.</t>
-      <t id="113">El artículo y la cantidad de este grupo pasan a todos los demás grupos de esta pestaña en los que encaje. Un grupo con otro artículo lo conserva, y uno con este artículo nunca recibe menos.</t>
-      <t id="114">El artículo y la cantidad de este grupo pasan a todos los demás grupos de esta pestaña en los que encaje, reemplazando lo que tengan.</t>
+      <t id="113">El artículo de este grupo pasa a todos los demás grupos de esta pestaña en los que encaje, que se llenan en la misma proporción \(2 de 4 pasa a ser 1 de 2\). Un grupo con otro artículo lo conserva, y uno con este artículo nunca recibe menos.</t>
+      <t id="114">El artículo de este grupo pasa a todos los demás grupos de esta pestaña en los que encaje, que se llenan en la misma proporción \(2 de 4 pasa a ser 1 de 2\), reemplazando lo que tengan.</t>
       <t id="115">Este artículo en esta ranura y en todas las demás ranuras vacías en las que encaje.</t>
       <t id="116">Este artículo en esta ranura y en todas las demás ranuras en las que encaje, reemplazando lo que tengan.</t>
       <t id="117">Este artículo en todas las demás ranuras vacías en las que encaje.</t>
@@ -30,10 +30,16 @@
       <t id="121">Llenar ranuras compatibles, con reemplazo</t>
       <t id="122">Copiar a ranuras compatibles</t>
       <t id="123">Copiar a ranuras compatibles, con reemplazo</t>
+      <t id="124">Vaciar grupos compatibles</t>
+      <t id="125">Vaciar grupos compatibles globalmente</t>
+      <t id="126">Vaciar ranuras compatibles</t>
       <t id="130">Este artículo en cada ranura de este grupo y de todos los demás grupos en los que encaje, tanto en Grupos de Torreta como en Grupos de Motores. Un grupo con otro artículo lo conserva.</t>
       <t id="131">Este artículo en cada ranura de este grupo y de todos los demás grupos en los que encaje, tanto en Grupos de Torreta como en Grupos de Motores, reemplazando lo que tengan.</t>
-      <t id="132">El artículo y la cantidad de este grupo pasan a todos los demás grupos en los que encaje, tanto en Grupos de Torreta como en Grupos de Motores. Un grupo con otro artículo lo conserva, y uno con este artículo nunca recibe menos.</t>
-      <t id="133">El artículo y la cantidad de este grupo pasan a todos los demás grupos en los que encaje, tanto en Grupos de Torreta como en Grupos de Motores, reemplazando lo que tengan.</t>
+      <t id="132">El artículo de este grupo pasa a todos los demás grupos en los que encaje, tanto en Grupos de Torreta como en Grupos de Motores, que se llenan en la misma proporción \(2 de 4 pasa a ser 1 de 2\). Un grupo con otro artículo lo conserva, y uno con este artículo nunca recibe menos.</t>
+      <t id="133">El artículo de este grupo pasa a todos los demás grupos en los que encaje, tanto en Grupos de Torreta como en Grupos de Motores, que se llenan en la misma proporción \(2 de 4 pasa a ser 1 de 2\), reemplazando lo que tengan.</t>
+      <t id="134">Este tipo de artículo se elimina de este grupo y de todos los demás grupos de esta pestaña en los que encaje.</t>
+      <t id="135">Este tipo de artículo se elimina de este grupo y de todos los demás grupos en los que encaje, tanto en Grupos de Torreta como en Grupos de Motores.</t>
+      <t id="136">Este tipo de artículo se elimina de esta ranura y de todas las demás ranuras en las que encaje.</t>
 
       <!-- Section: Debug (90900) -->
       <t id="90900">Depuración</t>

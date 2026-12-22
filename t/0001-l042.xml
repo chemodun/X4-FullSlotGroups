@@ -20,8 +20,8 @@
       <t id="110">Tato položka na každé pozici této skupiny.</t>
       <t id="111">Tato položka na každé pozici této skupiny i každé další skupiny na této kartě, do které se hodí. Skupina s jinou položkou si ji ponechá.</t>
       <t id="112">Tato položka na každé pozici této skupiny i každé další skupiny na této kartě, do které se hodí, s nahrazením jejich obsahu.</t>
-      <t id="113">Položka této skupiny se i s počtem kusů přenese do každé další skupiny na této kartě, do které se hodí. Skupina s jinou položkou si ji ponechá, skupina s touto položkou nikdy nedostane méně kusů.</t>
-      <t id="114">Položka této skupiny se i s počtem kusů přenese do každé další skupiny na této kartě, do které se hodí, s nahrazením jejich obsahu.</t>
+      <t id="113">Položka této skupiny se přenese do každé další skupiny na této kartě, do které se hodí, a to ve stejném poměru \(2 ze 4 se změní na 1 ze 2\). Skupina s jinou položkou si ji ponechá, skupina s touto položkou nikdy nedostane méně kusů.</t>
+      <t id="114">Položka této skupiny se přenese do každé další skupiny na této kartě, do které se hodí, a to ve stejném poměru \(2 ze 4 se změní na 1 ze 2\), s nahrazením jejich obsahu.</t>
       <t id="115">Tato položka na této pozici a na každé další prázdné pozici, do které se hodí.</t>
       <t id="116">Tato položka na této pozici a na každé další pozici, do které se hodí, s nahrazením jejich obsahu.</t>
       <t id="117">Tato položka na každé další prázdné pozici, do které se hodí.</t>
@@ -30,10 +30,16 @@
       <t id="121">Zaplnit odpovídající pozice, s nahrazením</t>
       <t id="122">Zkopírovat do odpovídajících pozic</t>
       <t id="123">Zkopírovat do odpovídajících pozic, s nahrazením</t>
+      <t id="124">Vyprázdnit odpovídající skupiny</t>
+      <t id="125">Vyprázdnit odpovídající skupiny globálně</t>
+      <t id="126">Vyprázdnit odpovídající pozice</t>
       <t id="130">Tato položka na každé pozici této skupiny i každé další skupiny, do které se hodí, na kartách Skupina věží a Skupina motorů. Skupina s jinou položkou si ji ponechá.</t>
       <t id="131">Tato položka na každé pozici této skupiny i každé další skupiny, do které se hodí, na kartách Skupina věží a Skupina motorů, s nahrazením jejich obsahu.</t>
-      <t id="132">Položka této skupiny se i s počtem kusů přenese do každé další skupiny, do které se hodí, na kartách Skupina věží a Skupina motorů. Skupina s jinou položkou si ji ponechá, skupina s touto položkou nikdy nedostane méně kusů.</t>
-      <t id="133">Položka této skupiny se i s počtem kusů přenese do každé další skupiny, do které se hodí, na kartách Skupina věží a Skupina motorů, s nahrazením jejich obsahu.</t>
+      <t id="132">Položka této skupiny se přenese do každé další skupiny, do které se hodí, na kartách Skupina věží a Skupina motorů, a to ve stejném poměru \(2 ze 4 se změní na 1 ze 2\). Skupina s jinou položkou si ji ponechá, skupina s touto položkou nikdy nedostane méně kusů.</t>
+      <t id="133">Položka této skupiny se přenese do každé další skupiny, do které se hodí, na kartách Skupina věží a Skupina motorů, a to ve stejném poměru \(2 ze 4 se změní na 1 ze 2\), s nahrazením jejich obsahu.</t>
+      <t id="134">Tento typ položky se odebere z této skupiny i z každé další skupiny na této kartě, do které se hodí.</t>
+      <t id="135">Tento typ položky se odebere z této skupiny i z každé další skupiny, do které se hodí, na kartách Skupina věží a Skupina motorů.</t>
+      <t id="136">Tento typ položky se odebere z této pozice i z každé další pozice, do které se hodí.</t>
 
       <!-- Section: Debug (90900) -->
       <t id="90900">Ladění</t>

@@ -20,8 +20,8 @@
       <t id="110">Questo oggetto in ogni slot di questo gruppo.</t>
       <t id="111">Questo oggetto in ogni slot di questo gruppo e di ogni altro gruppo compatibile di questa scheda. Un gruppo con un altro oggetto lo mantiene.</t>
       <t id="112">Questo oggetto in ogni slot di questo gruppo e di ogni altro gruppo compatibile di questa scheda, sostituendo ciò che contengono.</t>
-      <t id="113">L'oggetto e la quantità di questo gruppo vanno in ogni altro gruppo compatibile di questa scheda. Un gruppo con un altro oggetto lo mantiene, uno con questo oggetto non ne avrà mai di meno.</t>
-      <t id="114">L'oggetto e la quantità di questo gruppo vanno in ogni altro gruppo compatibile di questa scheda, sostituendo ciò che contengono.</t>
+      <t id="113">L'oggetto di questo gruppo va in ogni altro gruppo compatibile di questa scheda, riempito nella stessa proporzione \(2 su 4 diventa 1 su 2\). Un gruppo con un altro oggetto lo mantiene, uno con questo oggetto non ne avrà mai di meno.</t>
+      <t id="114">L'oggetto di questo gruppo va in ogni altro gruppo compatibile di questa scheda, riempito nella stessa proporzione \(2 su 4 diventa 1 su 2\), sostituendo ciò che contengono.</t>
       <t id="115">Questo oggetto in questo slot e in ogni altro slot vuoto compatibile.</t>
       <t id="116">Questo oggetto in questo slot e in ogni altro slot compatibile, sostituendo ciò che contengono.</t>
       <t id="117">Questo oggetto in ogni altro slot vuoto compatibile.</t>
@@ -30,10 +30,16 @@
       <t id="121">Riempi gli slot compatibili, con sostituzione</t>
       <t id="122">Copia negli slot compatibili</t>
       <t id="123">Copia negli slot compatibili, con sostituzione</t>
+      <t id="124">Svuota i gruppi compatibili</t>
+      <t id="125">Svuota i gruppi compatibili globalmente</t>
+      <t id="126">Svuota gli slot compatibili</t>
       <t id="130">Questo oggetto in ogni slot di questo gruppo e di ogni altro gruppo compatibile, sia in Gruppi di Torrette che in Gruppi di Motori. Un gruppo con un altro oggetto lo mantiene.</t>
       <t id="131">Questo oggetto in ogni slot di questo gruppo e di ogni altro gruppo compatibile, sia in Gruppi di Torrette che in Gruppi di Motori, sostituendo ciò che contengono.</t>
-      <t id="132">L'oggetto e la quantità di questo gruppo vanno in ogni altro gruppo compatibile, sia in Gruppi di Torrette che in Gruppi di Motori. Un gruppo con un altro oggetto lo mantiene, uno con questo oggetto non ne avrà mai di meno.</t>
-      <t id="133">L'oggetto e la quantità di questo gruppo vanno in ogni altro gruppo compatibile, sia in Gruppi di Torrette che in Gruppi di Motori, sostituendo ciò che contengono.</t>
+      <t id="132">L'oggetto di questo gruppo va in ogni altro gruppo compatibile, sia in Gruppi di Torrette che in Gruppi di Motori, riempito nella stessa proporzione \(2 su 4 diventa 1 su 2\). Un gruppo con un altro oggetto lo mantiene, uno con questo oggetto non ne avrà mai di meno.</t>
+      <t id="133">L'oggetto di questo gruppo va in ogni altro gruppo compatibile, sia in Gruppi di Torrette che in Gruppi di Motori, riempito nella stessa proporzione \(2 su 4 diventa 1 su 2\), sostituendo ciò che contengono.</t>
+      <t id="134">Questo tipo di oggetto viene rimosso da questo gruppo e da ogni altro gruppo compatibile di questa scheda.</t>
+      <t id="135">Questo tipo di oggetto viene rimosso da questo gruppo e da ogni altro gruppo compatibile, sia in Gruppi di Torrette che in Gruppi di Motori.</t>
+      <t id="136">Questo tipo di oggetto viene rimosso da questo slot e da ogni altro slot compatibile.</t>
 
       <!-- Section: Debug (90900) -->
       <t id="90900">Debug</t>

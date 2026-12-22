@@ -20,8 +20,8 @@
       <t id="110">Este item em cada espaço deste grupo.</t>
       <t id="111">Este item em cada espaço deste grupo e de todos os outros grupos desta aba em que ele se encaixe. Um grupo com outro item o mantém.</t>
       <t id="112">Este item em cada espaço deste grupo e de todos os outros grupos desta aba em que ele se encaixe, substituindo o que eles contêm.</t>
-      <t id="113">O item e a quantidade deste grupo vão para todos os outros grupos desta aba em que ele se encaixe. Um grupo com outro item o mantém, e um com este item nunca fica com menos.</t>
-      <t id="114">O item e a quantidade deste grupo vão para todos os outros grupos desta aba em que ele se encaixe, substituindo o que eles contêm.</t>
+      <t id="113">O item deste grupo vai para todos os outros grupos desta aba em que ele se encaixe, preenchidos na mesma proporção \(2 de 4 vira 1 de 2\). Um grupo com outro item o mantém, e um com este item nunca fica com menos.</t>
+      <t id="114">O item deste grupo vai para todos os outros grupos desta aba em que ele se encaixe, preenchidos na mesma proporção \(2 de 4 vira 1 de 2\), substituindo o que eles contêm.</t>
       <t id="115">Este item neste espaço e em todos os outros espaços vazios em que ele se encaixe.</t>
       <t id="116">Este item neste espaço e em todos os outros espaços em que ele se encaixe, substituindo o que eles contêm.</t>
       <t id="117">Este item em todos os outros espaços vazios em que ele se encaixe.</t>
@@ -30,10 +30,16 @@
       <t id="121">Preencher espaços compatíveis, com substituição</t>
       <t id="122">Copiar para espaços compatíveis</t>
       <t id="123">Copiar para espaços compatíveis, com substituição</t>
+      <t id="124">Esvaziar grupos compatíveis</t>
+      <t id="125">Esvaziar grupos compatíveis globalmente</t>
+      <t id="126">Esvaziar espaços compatíveis</t>
       <t id="130">Este item em cada espaço deste grupo e de todos os outros grupos em que ele se encaixe, tanto em Grupos de Torres quanto em Grupos de motores. Um grupo com outro item o mantém.</t>
       <t id="131">Este item em cada espaço deste grupo e de todos os outros grupos em que ele se encaixe, tanto em Grupos de Torres quanto em Grupos de motores, substituindo o que eles contêm.</t>
-      <t id="132">O item e a quantidade deste grupo vão para todos os outros grupos em que ele se encaixe, tanto em Grupos de Torres quanto em Grupos de motores. Um grupo com outro item o mantém, e um com este item nunca fica com menos.</t>
-      <t id="133">O item e a quantidade deste grupo vão para todos os outros grupos em que ele se encaixe, tanto em Grupos de Torres quanto em Grupos de motores, substituindo o que eles contêm.</t>
+      <t id="132">O item deste grupo vai para todos os outros grupos em que ele se encaixe, tanto em Grupos de Torres quanto em Grupos de motores, preenchidos na mesma proporção \(2 de 4 vira 1 de 2\). Um grupo com outro item o mantém, e um com este item nunca fica com menos.</t>
+      <t id="133">O item deste grupo vai para todos os outros grupos em que ele se encaixe, tanto em Grupos de Torres quanto em Grupos de motores, preenchidos na mesma proporção \(2 de 4 vira 1 de 2\), substituindo o que eles contêm.</t>
+      <t id="134">Este tipo de item é removido deste grupo e de todos os outros grupos desta aba em que ele se encaixe.</t>
+      <t id="135">Este tipo de item é removido deste grupo e de todos os outros grupos em que ele se encaixe, tanto em Grupos de Torres quanto em Grupos de motores.</t>
+      <t id="136">Este tipo de item é removido deste espaço e de todos os outros espaços em que ele se encaixe.</t>
 
       <!-- Section: Debug (90900) -->
       <t id="90900">Depuração</t>

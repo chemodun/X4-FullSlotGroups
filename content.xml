@@ -3,12 +3,12 @@
   id="ws_3860654449"
   name="Full Slot Groups"
   author="Chem O`Dun"
-  version="100"
+  version="101"
   date="2026-12-22"
   save="false"
   sync="false"
   enabled="true"
-  lastupdate="1797894896"
+  lastupdate="1797929505"
   description="Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot.">
   <text language="7"
     description="Right-click a turret or shield in the loadout screen to fill its whole group, or to copy it to every matching group or slot."></text>

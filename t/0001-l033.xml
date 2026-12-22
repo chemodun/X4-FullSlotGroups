@@ -20,8 +20,8 @@
       <t id="110">Cet objet va dans chaque emplacement de ce groupe.</t>
       <t id="111">Cet objet va dans chaque emplacement de ce groupe et de chaque autre groupe compatible de cet onglet. Un groupe équipé d'un autre objet le conserve.</t>
       <t id="112">Cet objet va dans chaque emplacement de ce groupe et de chaque autre groupe compatible de cet onglet, en remplaçant ce qui y est installé.</t>
-      <t id="113">L'objet et la quantité de ce groupe sont copiés vers chaque autre groupe compatible de cet onglet. Un groupe équipé d'un autre objet le conserve, un groupe équipé de cet objet n'en reçoit jamais moins.</t>
-      <t id="114">L'objet et la quantité de ce groupe sont copiés vers chaque autre groupe compatible de cet onglet, en remplaçant ce qui y est installé.</t>
+      <t id="113">L'objet de ce groupe est copié vers chaque autre groupe compatible de cet onglet, rempli dans la même proportion \(2 sur 4 devient 1 sur 2\). Un groupe équipé d'un autre objet le conserve, un groupe équipé de cet objet n'en reçoit jamais moins.</t>
+      <t id="114">L'objet de ce groupe est copié vers chaque autre groupe compatible de cet onglet, rempli dans la même proportion \(2 sur 4 devient 1 sur 2\), en remplaçant ce qui y est installé.</t>
       <t id="115">Cet objet va dans cet emplacement et dans chaque autre emplacement vide compatible.</t>
       <t id="116">Cet objet va dans cet emplacement et dans chaque autre emplacement compatible, en remplaçant ce qui y est installé.</t>
       <t id="117">Cet objet va dans chaque autre emplacement vide compatible.</t>
@@ -30,10 +30,16 @@
       <t id="121">Remplir les emplacements compatibles, avec remplacement</t>
       <t id="122">Copier vers les emplacements compatibles</t>
       <t id="123">Copier vers les emplacements compatibles, avec remplacement</t>
+      <t id="124">Vider les groupes compatibles</t>
+      <t id="125">Vider globalement les groupes compatibles</t>
+      <t id="126">Vider les emplacements compatibles</t>
       <t id="130">Cet objet va dans chaque emplacement de ce groupe et de chaque autre groupe compatible, dans les Groupes de tourelles comme dans les Groupes de moteurs. Un groupe équipé d'un autre objet le conserve.</t>
       <t id="131">Cet objet va dans chaque emplacement de ce groupe et de chaque autre groupe compatible, dans les Groupes de tourelles comme dans les Groupes de moteurs, en remplaçant ce qui y est installé.</t>
-      <t id="132">L'objet et la quantité de ce groupe sont copiés vers chaque autre groupe compatible, dans les Groupes de tourelles comme dans les Groupes de moteurs. Un groupe équipé d'un autre objet le conserve, un groupe équipé de cet objet n'en reçoit jamais moins.</t>
-      <t id="133">L'objet et la quantité de ce groupe sont copiés vers chaque autre groupe compatible, dans les Groupes de tourelles comme dans les Groupes de moteurs, en remplaçant ce qui y est installé.</t>
+      <t id="132">L'objet de ce groupe est copié vers chaque autre groupe compatible, dans les Groupes de tourelles comme dans les Groupes de moteurs, rempli dans la même proportion \(2 sur 4 devient 1 sur 2\). Un groupe équipé d'un autre objet le conserve, un groupe équipé de cet objet n'en reçoit jamais moins.</t>
+      <t id="133">L'objet de ce groupe est copié vers chaque autre groupe compatible, dans les Groupes de tourelles comme dans les Groupes de moteurs, rempli dans la même proportion \(2 sur 4 devient 1 sur 2\), en remplaçant ce qui y est installé.</t>
+      <t id="134">Ce type d'objet est retiré de ce groupe et de chaque autre groupe compatible de cet onglet.</t>
+      <t id="135">Ce type d'objet est retiré de ce groupe et de chaque autre groupe compatible, dans les Groupes de tourelles comme dans les Groupes de moteurs.</t>
+      <t id="136">Ce type d'objet est retiré de cet emplacement et de chaque autre emplacement compatible.</t>
 
       <!-- Section: Debug (90900) -->
       <t id="90900">Débogage</t>
