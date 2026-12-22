@@ -5,10 +5,11 @@ Right-click a turret or shield in the loadout screen to fill its whole group, or
 [size=3][u][b]Features[/b][/u][/size]
 [list]
 [*] [b]Fill a group[/b]: right-click a turret or shield of a turret or shield group and pick [b]Fill this group[/b]: the group gets it in all its slots at once instead of one.
-[*] [b]Fill matching groups[/b]: on an item the group does not hold yet, fills the group and every other group of the same tab the item fits; [b]with replace[/b] also takes the groups that hold another item.
-[*] [b]Copy to matching groups[/b]: on the item a group already holds, copies the item and its count to every other group of the same tab it fits; [b]with replace[/b] also takes the groups that hold another item.
+[*] [b]Fill matching groups[/b]: until the group is full of the item, fills the group and every other group of the same tab the item fits; [b]with replace[/b] also takes the groups that hold another item.
+[*] [b]Copy to matching groups[/b]: on the item a group already holds, copies the item to every other group of the same tab it fits, filled in the same proportion: a full group makes the others full, 2 of 4 becomes 1 of 2. The count is rounded to the nearest and is never below one. [b]With replace[/b] also takes the groups that hold another item.
 [*] [b]Globally[/b]: a shield fits the groups under [b]Turret Groups[/b] and under [b]Engine Groups[/b] alike. The [b]globally[/b] entries take the groups of both tabs; they are offered only when the item fits a group of the other tab.
 [*] [b]Single slots[/b]: for the guns, turrets and shields outside groups, right-click the item a slot holds and pick [b]Copy to matching slots[/b] to put it into every other empty slot it fits, or [b]with replace[/b] for every slot it fits. On an empty slot any item offers [b]Fill matching slots[/b]: this slot and the other slots in one step.
+[*] [b]Empty matching groups and slots[/b]: right-click the [b]empty[/b] card and pick [b]Empty matching groups[/b] to remove the turrets, or the shields, from this group and from every other group of the same tab that takes the same kind of item, whatever it holds; [b]globally[/b] takes the groups of both tabs. For the guns, turrets and shields outside groups the entry is [b]Empty matching slots[/b].
 [*] [b]Only what applies[/b]: the matching entries appear only when another group or slot takes the item.
 [*] [b]Station modules too[/b]: the group actions work in the loadout of a station module in the build menu.
 [*] [b]One step back[/b]: in the ship loadout screen, [b]Undo[/b] takes a whole action back in one press.
@@ -18,12 +19,13 @@ Right-click a turret or shield in the loadout screen to fill its whole group, or
 [size=3][u][b]Limitations[/b][/u][/size]
 [list]
 [*] Without [b]globally[/b] an action stays in the tab it was picked in: a shield picked under [b]Turret Groups[/b] leaves the engine groups as they are.
-[*] Without [b]with replace[/b] nothing already planned is removed: a group or slot holding another item keeps it, and a group holding the same item only gets more.
+[*] A [b]Fill[/b] or [b]Copy[/b] entry without [b]with replace[/b] removes nothing already planned: a group or slot holding another item keeps it, and a group holding the same item only gets more.
 [*] Only what a slot or group can take at that place is filled in, as for a click: an item the shipyard does not sell or you have no licence for is left out, and an installed item it cannot sell again stays at its installed count.
 [*] Slots and groups with a modded weapon or shield are left as they are, as are slots holding an item the game asks about before removing it.
+[*] Built-in equipment the game never lets you remove, such as the main battery of the Asgard, stays in place.
 [*] Missile launcher slots the game shows as one entry are left to the game.
 [*] Engines and thrusters have no actions: the game already sets them for all their slots at once.
-[*] The actions sit in the item's right-click menu, under [b]Encyclopedia[/b]: like that menu, they are not offered in the custom game start editor.
+[*] The actions sit in the item's right-click menu, under [b]Encyclopedia[/b], or in the menu of the [b]empty[/b] card: like the item's menu, they are not offered in the custom game start editor.
 [/list]
 [size=3][u][b]Requirements[/b][/u][/size]
 [list]
@@ -62,7 +64,7 @@ Or you can do it via the Nexus Mods - [url=https://www.nexusmods.com/x4foundatio
 
 Open the loadout of a ship or of a station module as usual, select a group or a slot, and right-click an item card. The actions are listed under [b]Encyclopedia[/b]; one that would change nothing is greyed out. Change any slot or count afterwards as without this extension.
 
-On an item the group does not hold yet, the menu offers [b]Fill this group[/b] and the [b]Fill matching groups[/b] entries. A medium shield also fits the XL1 group under [b]Engine Groups[/b] of the Colossus, so the two [b]globally[/b] entries are offered as well:
+Until the group is full of the item, the menu offers [b]Fill this group[/b] and the [b]Fill matching groups[/b] entries. A medium shield also fits the XL1 group under [b]Engine Groups[/b] of the Colossus, so the two [b]globally[/b] entries are offered as well:
 
 [img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/group_fill_menu.png[/img]
 [img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/panel_group_fill_menu.png[/img]
@@ -72,10 +74,15 @@ On an item the group does not hold yet, the menu offers [b]Fill this group[/b] a
 [img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/groups_filled.png[/img]
 [img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/panel_groups_filled.png[/img]
 
-On the item a group already holds, the [b]Copy to matching groups[/b] entries copy the group's item and count to the other groups. [b]Fill this group[/b] is greyed out here, as M1 is already full:
+On the item a group already holds, the [b]Copy to matching groups[/b] entries copy the group's item to the other groups in the same proportion. [b]Fill this group[/b] is greyed out here and the [b]Fill matching groups[/b] entries are not offered, as M1 is already full; on a partly filled group both kinds are offered:
 
 [img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/group_copy_menu.png[/img]
 [img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/panel_group_copy_menu.png[/img]
+
+The [b]empty[/b] card has a menu of its own. [b]Empty matching groups[/b] removes the shields of L1 and M1 to M8 here, and the [b]globally[/b] entry those of the XL1 group under [b]Engine Groups[/b] as well; the turrets stay. To empty only the selected group, left-click the card as usual:
+
+[img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/group_empty_menu.png[/img]
+[img]https://raw.githubusercontent.com/chemodun/X4-FullSlotGroups/refs/heads/main/docs/images/panel_group_empty_menu.png[/img]
 
 For slots outside the groups, such as the three extra-large shield slots of the Colossus, any item on an empty slot offers [b]Fill matching slots[/b]:
 
@@ -111,6 +118,18 @@ The [b]Full Slot Groups[/b] page in [b]Extension Options[/b] holds the debug lev
 [/list]
 [size=3][u][b]Changelog[/b][/u][/size]
 
+[size=3][u][i][1.01] - 2026-12-22[/i][/u][/size]
+[list]
+[*] [b]Added[/b]
+[list]
+[*] Right-click menu on the [b]empty[/b] card: [b]Empty matching groups[/b], [b]Empty matching groups globally[/b] and [b]Empty matching slots[/b].
+[/list]
+[*] [b]Changed[/b]
+[list]
+[*] The [b]Copy to matching groups[/b] entries copy the proportion of the group that is filled, not the exact count.
+[*] The [b]Fill matching groups[/b] entries are offered on the group's own item too while the group is not full.
+[/list]
+[/list]
 [size=3][u][i][1.00] - 2026-12-22[/i][/u][/size]
 [list]
 [*] [b]Added[/b]
